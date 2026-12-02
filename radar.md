@@ -1,576 +1,602 @@
-# 订阅雷达 2026-12-01（回看 24 小时）
-频道 878/944 抓取成功 · 新视频 300 条
+# 订阅雷达 2026-12-02（回看 24 小时）
+频道 879/944 抓取成功 · 新视频 300 条
+
+## 王剑每日观察Kim's Observation（15）
+- [习近平如何推动“国进民退”？王剑每日观察 #shortsvideo #shortsviral #shortsfeed](https://youtu.be/lDlARlL7J2o) · 2026-12-02T19:44
+- [美国起诉中国女商人金迪，指其为中国政府代理人/王剑每日观察](https://youtu.be/jDacjTUNT80) · 2026-12-02T18:58
+- [哈尔滨洗浴中心疑似中毒致34人死亡，消息被封杀/王剑每日观察 #shortsvideo #shortsviral #shortsfeed](https://youtu.be/Nwv9XCN8oV4) · 2026-12-02T18:40
+- [解放军宣布在东海巡航 中日关系持续紧张/王剑每日观察 #shortsvideo #shortsviral #shortsfeed #shortvideo](https://youtu.be/v5sc5YQI9JU) · 2026-12-02T18:37
+- [习近平和金正恩连见两天，都谈了什么？/王剑每日观察 #shortsfeed #shortsvideo #shortsviral](https://youtu.be/1OqitcfxnKc) · 2026-12-02T18:29
+- [美国司法部向英伟达发传票，追查芯片走私案/王剑每日观察 #shortsfeed #shortsvideo #shortsviral](https://youtu.be/dihzojbXpy4) · 2026-12-02T18:27
+- [原湖南省委书记沈晓明官宣落马/从央企的膨胀看习近平何以重创中国经济/司法部向英伟达发传票/王剑每日观察/20261202](https://youtu.be/iGBCP-fHChA) · 2026-12-02T18:11
+- [原湖南省委书记沈晓明官宣落马/王剑每日观察 #shortsviral #shortsvideo #shortsfeed](https://youtu.be/ynisoYw6ov8) · 2026-12-02T17:16
+- [黄仁勋在国会闭门质询里说了啥？/新闻8分钟](https://youtu.be/vDcj4J-nQvI) · 2026-12-02T16:50
+- [黄仁勋证实万斯亲自打电话促成复职/王剑每日观察 #shortsfeed #shortsvideo #shortsviral](https://youtu.be/NehgU3D0_ug) · 2026-12-02T06:40
+- [国会追问黄仁勋9个多小时，到底问出了什么？/王剑每日观察 #shortsfeed #shortsvideo #shortsviral](https://youtu.be/ZrRted-U7xk) · 2026-12-02T06:28
+- [众院通过法案，允许爱泼斯坦案受害者起诉司法部/王剑每日观察 #shortsviral #shortsfeed #shortsvideo #shortvideo](https://youtu.be/cuMFCmxT9jw) · 2026-12-02T06:15
+- [中国在近地轨道试验反卫星武器/王剑每日观察 #shortsvideo #shortsviral #shortsfeed #shortvideo](https://youtu.be/MtobcuRzbnk) · 2026-12-02T06:11
+- [英伟达黄仁勋在国会闭门质询里说了啥？/股神巴菲特去世享年96岁/美国通过基建改革法案/王剑每日观察/20261201](https://youtu.be/FteYQY1JWIc) · 2026-12-02T05:44
+- [金正恩带着核武来做客，习近平给足了排场/王剑每日观察 #shortsvideo #shortsviral #shortsfeed](https://youtu.be/qVTXFRRSu6A) · 2026-12-02T04:42
 
 ## TEDx Talks（15）
-- [The power of playfulness for women | Terrin Ammar | TEDxCincinnati](https://youtu.be/mNVOhGdIBGA) · 2026-12-01T16:27
-- [The Hidden Cost of Working One More Year | James Conole | TEDxCincinnati](https://youtu.be/LTGw-2r0WNk) · 2026-12-01T16:27
-- [A new game for a more unified America | Harry Nathan Gottlieb | TEDxCincinnati](https://youtu.be/LaeJ-qA8ffc) · 2026-12-01T16:27
-- [Winning Your Worth Beyond the Scoreboard  | Grant Douglas House | TEDxCincinnati](https://youtu.be/bdbxDGdRNMU) · 2026-12-01T16:27
-- [Live as if you have five years left | Jo Davis | TEDxCincinnati](https://youtu.be/_zTudAWJlyw) · 2026-12-01T16:27
-- [When the Only Way Up Is Down  | Judah Taub | TEDxCincinnati](https://youtu.be/zR0wT9YzJe0) · 2026-12-01T16:27
-- [Celebrate Giving Tuesday with TED](https://youtu.be/5dhRYDZ6N8w) · 2026-12-01T16:21
-- [We Are All A Little Like The Medici | Maddox Starr | TEDxPWHS Youth](https://youtu.be/NwRb0SCFW2M) · 2026-12-01T16:21
-- [The Most Important Technology Is the One You Never See | Ravinder Akula | TEDxCGC Mohali](https://youtu.be/YKtSQttCdlQ) · 2026-12-01T16:21
-- [El "romance" electoral: ¿ciudadanos o followers? | Ana Gabriela Sáenz Barrera | TEDxParque Fundidora](https://youtu.be/IyEaCnmAato) · 2026-12-01T16:20
-- [Don't Unscramble Me: Let Children Discover Their Own Way | SVSU  | Manan Aggarwal | TEDxSVSU](https://youtu.be/c3PcVGx-e1Q) · 2026-12-01T16:19
-- [Your edge isnt AI its You | Khushi Grewal | TEDxIIIT Raichur](https://youtu.be/a_iD9UF0tes) · 2026-12-01T16:19
-- [From If to When: What 221 Days Without Insulin Has Taught Me | Katie Beth Hand | TEDxVisalia](https://youtu.be/6xFtSgfy_2A) · 2026-12-01T16:18
-- [Lo zen e l'arte di andare a funghi | Matteo Righetto | TEDxTreviso](https://youtu.be/oP4aMDR73C8) · 2026-12-01T16:18
-- [Il tempo giusto della democrazia  | Martina Carone | TEDxTreviso](https://youtu.be/l8yPLb0dI8c) · 2026-12-01T16:17
-
-## 消失的國界│從台灣看見世界的故事（15）
-- [黃仁勳赴美國會閉門聽證! 兩黨角力掀政壇震撼彈｜消失的國界](https://youtu.be/yWaWhOhe648) · 2026-12-01T13:33
-- [中國留學生隨機推人落軌 冷血喊:想讓母親來看我｜消失的國界](https://youtu.be/Icy8UjKtcls) · 2026-12-01T13:04
-- [鄰國經濟面臨嚴峻大考驗！北韓大開烤肉店背後隱現飢荒 中國內需疲軟衝擊大｜消失的國界](https://youtu.be/B-AvETLyrZE) · 2026-12-01T12:05
-- [跨國民主浪潮與政治變局！川普民粹神話面臨考驗 歐洲政壇迎來高度動盪期｜消失的國界](https://youtu.be/yvBXz_z4vOE) · 2026-12-01T12:05
-- [習近平訪美前夕東北亞局勢升溫！金正恩睽違44年國是訪中牽動美中角力｜消失的國界](https://youtu.be/vv6nBS7jR6U) · 2026-12-01T12:04
-- [東京車站隨機殺人震撼日本！20歲中國籍留學生遭逮　犯案動機竟稱「想見媽媽」？19歲女大生遭推落軌身亡　供稱刻意挑「無月台門」車站、專找較矮女性下手｜消失的國界](https://youtu.be/u0_VMeXoJtI) · 2026-12-01T11:45
-- [晶片巨頭深陷美國會政治風暴！黃仁勳出席閉門聽證 兩黨角力掀發政壇震撼彈｜消失的國界](https://youtu.be/JEPYCem8_C0) · 2026-12-01T11:36
-- [日本東京JR車站驚傳隨機推人落軌！中國留學生冷血犯案引發社會強烈反感｜消失的國界](https://youtu.be/ELinrUqLBnw) · 2026-12-01T11:07
-- [現代人飲食習慣亮紅燈！美國萬人規模長期研究揭露：深夜進食與肝病風險的隱密關聯｜消失的國界](https://youtu.be/MoaG9BdsKkg) · 2026-12-01T11:07
-- [日本超商掀生存戰！全家「城市襪」紅到開專賣店、海外客瘋搶　Lawson進軍生鮮、AI開發酸黃瓜檸檬塔　物價高漲下零售業瘋找第二成長曲線｜消失的國界](https://youtu.be/l7ZTfh25wHI) · 2026-12-01T11:00
-- [金正恩突然高規格訪中！44年來北韓領導人再以國事訪問規格訪中　習近平親自舉行歡迎儀式　李雪主、崔善姬隨行　川習會前「習金會」要談什麼？｜【國際特快車】消失的國界](https://youtu.be/FV5MizGPRVs) · 2026-12-01T10:00
-- [南韓餐飲食安爭議引公憤！冰沙混入塑膠匙碎片 業者探望失言掀風波｜消失的國界](https://youtu.be/X7RA-DNrkJE) · 2026-12-01T09:35
-- [美國耶誕季科技裝置與竊案並起！白宮56樹迎節 童軍40棵樹遭竊｜消失的國界](https://youtu.be/DjLi-yZkDGE) · 2026-12-01T09:26
-- [金正恩今抵北京國事訪問！隔44年再獲國賓禮遇 搶在G20美中峰會前會習近平｜消失的國界](https://youtu.be/5jBNtW0dVYw) · 2026-12-01T05:20
-- [波蘭總統保密贈川普鑲金琥珀王座惹議！黃金白銀橡木打造賀80大壽 美波外交禮節引關注｜消失的國界](https://youtu.be/VcpFuU9qczE) · 2026-12-01T05:19
+- [Your phone is dirtier than a toilet—seriously #shorts #tedx](https://youtu.be/ZVgDF8Jp5kk) · 2026-12-02T18:00
+- [Dance the Rhythm, Don't Just Count It | Daniel Ahifon | TEDxSeoul](https://youtu.be/3cgmFWbcSRs) · 2026-12-02T17:59
+- [기술이 부드러워질 때 인간의 삶은 더욱 단단해집니다 | Jee Hwan Ryu | TEDxSeoul](https://youtu.be/TKWI38V2nEE) · 2026-12-02T17:59
+- [Change Climate Change | Sujong Jeong | TEDxSeoul](https://youtu.be/yaCnb_1PZpc) · 2026-12-02T17:59
+- [A Gallery without doors | Harshvardhan Kadam | TEDxPune](https://youtu.be/w65jgI4Wgq0) · 2026-12-02T17:58
+- [In an all-knowing world,what is privacy? | Ayaan Chakraborty | TEDxCandor Intl School Youth](https://youtu.be/Ws6neSLZhbo) · 2026-12-02T17:58
+- [Not Knowing Is a Skill | Tiya Jain | TEDxCandor Intl School Youth](https://youtu.be/K_Zu2T1RiPE) · 2026-12-02T17:58
+- [Wanted: Dead and Alive | Dr. Ria Deshpande | TEDxPune](https://youtu.be/dnVagrXFiM8) · 2026-12-02T17:58
+- [The People We are Becoming Strangers to | Sanvi Surana | TEDxCandor Intl School Youth](https://youtu.be/nleVXQLQ85w) · 2026-12-02T17:58
+- [Findable | Shibana Jayamurugan | TEDxCandor Intl School Youth](https://youtu.be/3TClZJQkNeA) · 2026-12-02T17:57
+- [What the world hasn't changed | Vihaan Bharadwaj | TEDxCandor Intl School Youth](https://youtu.be/QXyaEYn9cy8) · 2026-12-02T17:57
+- [A healthier world begins on our plate | Vihaan Biradar | TEDxCandor Intl School Youth](https://youtu.be/5ji181S82QA) · 2026-12-02T17:57
+- [The measure within | Satyan Mishra | TEDxPune](https://youtu.be/KzbuYg_W6L0) · 2026-12-02T17:57
+- [E mobility | Krithiksha Pal | TEDxCandor Intl School Youth](https://youtu.be/kODHqYNv1vk) · 2026-12-02T17:57
+- [Before you build anything, build the person carrying it. | Lena Margaryan | TEDxUWC Dilijan Youth](https://youtu.be/pbmTiDEXi8g) · 2026-12-02T17:55
 
 ## 全民話燒（15）
-- [小水滴讚沈伯洋有遠見　反酸蔣萬安「這1點」｜#全民話燒](https://youtu.be/kcF10LoY2mo) · 2026-12-01T11:15
-- [三本書登熱銷榜「還未收版稅」　沈伯洋：出版業需要多多支持｜#全民話燒](https://youtu.be/1loi0TDSkg0) · 2026-12-01T11:00
-- [舊金山小水滴快閃回台投票　坦言：9月就買機票了｜#全民話燒](https://youtu.be/kxpMQ6UWykQ) · 2026-12-01T10:45
-- [翁曉玲提議縮短民調封關期　游盈隆憂：讓假民調更猖獗｜#全民話燒](https://youtu.be/S5KMOufNDOA) · 2026-12-01T10:13
-- [翁曉玲提議縮短民調封關期　游盈隆憂：讓假民調更猖獗｜#全民話燒](https://youtu.be/Q8oGBM_55o8) · 2026-12-01T10:10
-- [旅居多國見證台灣能見度　小水滴喊：願再漂洋守護民主｜#全民話燒](https://youtu.be/SF1HLxf1yHQ) · 2026-12-01T10:02
-- [不滿不副署拒讓卓揆上台備詢　翁曉玲怒嗆將依法告發瀆職｜#全民話燒](https://youtu.be/gpGi7fKpdRI) · 2026-12-01T10:02
-- [從市長即將變「市長的頭家」　黃偉哲揭下一步：先休息1個月｜#全民話燒](https://youtu.be/pbaoKA8lSjY) · 2026-12-01T10:01
-- [張峻聲請驗票爆選務重大瑕疵　律師：封袋遭開拆恐遭變造｜#全民話燒](https://youtu.be/_7nLc9mqaqg) · 2026-12-01T10:01
-- [見小水滴高舉自己的書　沈伯洋曝1驚人事實網驚呆｜#全民話燒](https://youtu.be/OBo66gFMOPI) · 2026-12-01T10:00
-- [旅居多國見證台灣能見度　小水滴喊：願再漂洋守護民主｜#全民話燒](https://youtu.be/mIVDTybgMf0) · 2026-12-01T09:58
-- [三本書登熱銷榜「還未收版稅」　沈伯洋：出版業需要多多支持｜#全民話燒](https://youtu.be/aBKpOwKibKk) · 2026-12-01T09:45
-- [沈伯洋末場謝票車掃　向小水滴、媒體表達感謝｜#全民話燒](https://youtu.be/RjbFjGq3s2w) · 2026-12-01T09:30
-- [競選總部開放倒數　沈伯洋讚小水滴太有創意｜#全民話燒](https://youtu.be/kaP6MSu0Cw0) · 2026-12-01T09:00
-- [提書面質詢遭羅智強酸「當好立委」　沈伯洋反擊：常不出席的在國民黨｜#全民話燒](https://youtu.be/4eDWHoYBWbs) · 2026-12-01T09:00
+- [黃仁勳閉門會議狂回不知道？　川普續挺：該讓他回去主持大局｜#全民話燒](https://youtu.be/6dUql5jPtws) · 2026-12-02T09:47
+- [選舉藍營多縣市失利　盧秀燕：必須大刀闊斧改革｜#全民話燒](https://youtu.be/HP1Joz5ci4I) · 2026-12-02T09:45
+- [黃仁勳閉門會議狂回不知道？　川普續挺：該讓他回去主持大局｜#全民話燒](https://youtu.be/Rl225A_RC-0) · 2026-12-02T09:32
+- [藍營丟6縣市後要找正確的路　盧秀燕：本黨必須大刀闊斧改革｜#全民話燒](https://youtu.be/JjpNQXPAsYI) · 2026-12-02T09:13
+- [藍營丟6縣市後要找正確的路　盧秀燕：本黨必須大刀闊斧改革｜#全民話燒](https://youtu.be/PojzDIrbCRY) · 2026-12-02T09:12
+- [遭問是否要選總統　韓國瑜回應曝光｜#全民話燒](https://youtu.be/Yevb9znIC-4) · 2026-12-02T08:45
+- [張麗善遭控介入選務　雲縣府報警提告了｜#全民話燒](https://youtu.be/IxiVs4mCIDU) · 2026-12-02T08:30
+- [洋流慧聚引入黨潮！吳崢證實：已有數千人｜#全民話燒](https://youtu.be/Bzy69m_n6zE) · 2026-12-02T07:54
+- [洋流慧聚引入黨潮！吳崢證實：已有數千人｜#全民話燒](https://youtu.be/TN2ozfNhYVg) · 2026-12-02T07:51
+- [鄭麗文鞠躬道歉了！鬆口認：選舉失利、不符預期｜#全民話燒](https://youtu.be/SQi6fUKzwDM) · 2026-12-02T07:45
+- ["捐選舉補助款"感謝市民相挺　苗博雅曝154萬用於2事｜#全民話燒](https://youtu.be/Kb63PIZ4Wjw) · 2026-12-02T07:29
+- ["捐選舉補助款"感謝市民相挺　苗博雅曝154萬用於2事｜#全民話燒](https://youtu.be/e8k25BIq5DA) · 2026-12-02T07:28
+- [國台辦批索羅斯爭議倚外謀獨　沈伯洋：更證明中國有關｜#全民話燒](https://youtu.be/N5XP6w-bbok) · 2026-12-02T07:06
+- [國台辦批索羅斯爭議倚外謀獨　沈伯洋：更證明中國有關｜#全民話燒](https://youtu.be/Ll2nrXgY5kM) · 2026-12-02T07:02
+- [2028國民黨擺脫不了民眾黨？陳揮文：從蔣萬安例子可看出｜#全民話燒](https://youtu.be/EzGB7UV5JMU) · 2026-12-02T05:19
 
-## VS MEDIA Taiwan（14）
-- [GTA6自由世界卻搞得像坐牢？他痛批這些設計玩到一肚子火！｜VS MEDIAｘ@阿鬼搞甚麼鬼](https://youtu.be/sAjPrSflKg0) · 2026-12-01T14:00
-- [大阪最強海鮮市場1週只開1天！各種在地人氣美食價格超親民！｜VS MEDIAｘ@日本曼生活](https://youtu.be/e9FWJvCGkf4) · 2026-12-01T13:00
-- [直擊《活俠傳》開發團隊工作室！滿屋二創周邊承載著粉絲心意！｜VS MEDIAｘ@S3840FUYA](https://youtu.be/mdS6HYXH9uk) · 2026-12-01T12:00
-- [完美的時間點 #追劇 ｜VS MEDIAｘGeraldine Lee](https://youtu.be/aiQg49y-TGs) · 2026-12-01T11:30
-- [台灣獨特選舉文化香港人超好奇 驚嘆：選舉造勢竟能如此熱血？｜VS MEDIAｘ@120jubby](https://youtu.be/TqjF4F9kEys) · 2026-12-01T11:00
-- [果然主動沒好事嗎 #拍照 ｜VS MEDIAｘe_ly07](https://youtu.be/HGgvPXLbl98) · 2026-12-01T10:30
-- [5個人3種語言五排CS2 ？ 溝通完全失靈場面超爆笑！｜VS MEDIAｘ@MayBeNeider](https://youtu.be/O8hMVzugi8w) · 2026-12-01T10:00
-- [柴柴是不是都這樣？ #換毛期 ｜VS MEDIAｘ柴犬小宅](https://youtu.be/5Gtw27Bkf4c) · 2026-12-01T09:30
-- [20年前辦得到現在新車不行？開箱20年騎不壞的GSR 125｜VS MEDIAｘ@MotoStoryteller](https://youtu.be/I0HqjFkd-M0) · 2026-12-01T09:00
-- [NONO將入獄「學長」開先修班   Toyz教摺紙袋傳授獄中生存術｜VS MEDIAｘ@vvnews-vl3xf](https://youtu.be/qyBoX7vtjPI) · 2026-12-01T08:00
-- [蘿莉塔鞠躬致歉宣布全面停工 再澄清發文本意坦承用詞不當｜VS MEDIAｘ@vvnews-vl3xf](https://youtu.be/arTUAPkOy5E) · 2026-12-01T07:00
-- [🐱：給我忘掉剛才的意外 #好笑｜VS MEDIAｘ@小一二-0429](https://youtu.be/6JcqQFj_ydM) · 2026-12-01T06:30
-- [一定要滿分鑑定卡才值得收藏？收藏家真正捨不得賣的是什麼？｜VS MEDIAｘ@卡之國CardzGo](https://youtu.be/oncpoIIQLGs) · 2026-12-01T05:00
-- [麥塊的創辦人公開乞討算力？Notch怎麼了？江郎才盡了嗎？｜VS MEDIAｘ@LogoCat](https://youtu.be/hOYqLUS4dOI) · 2026-12-01T04:00
+## 消失的國界│從台灣看見世界的故事（14）
+- [俄烏衝突持續牽動歐洲安全！北約強硬挺烏 美國特使釋出和談正面訊號｜消失的國界](https://youtu.be/SBnf3YWFHCs) · 2026-12-02T12:28
+- [中朝峰會牽動美韓局勢！金正恩7度訪中會習近平 稱堅定力挺一中｜消失的國界](https://youtu.be/DdKbAXWLw3U) · 2026-12-02T12:20
+- [震撼全球投資界！股神巴菲特辭世 歐巴馬、比爾蓋茲齊發文哀悼讚「正直謙遜無私」留下超過台幣5兆身家 巴菲特生前早布局「不留龐大遺產給子女」 交棒阿貝爾股價飆歷史新高｜消失的國界](https://youtu.be/7x7Fc0VneRU) · 2026-12-02T12:00
+- [兩岸交鋒再起！北京批台灣民主實驗室拿索羅斯資助 沈伯洋談雙城交流｜消失的國界](https://youtu.be/64Y6i6kbgdw) · 2026-12-02T11:30
+- [投資傳奇巴菲特96歲辭世！兆元商業帝國與慈善遺澤 全球政商領袖悼念｜消失的國界](https://youtu.be/WNAkr5Fz6jA) · 2026-12-02T11:29
+- [輝達黃仁勳遭美議員閉門質詢12小時！晶片流向與國安爭議引全球關注｜消失的國界](https://youtu.be/hGvAKn4zY4M) · 2026-12-02T11:28
+- [法國年輕人「不想只求生存」！低薪、高房價與未來無望引爆怒火　抗議浪潮延燒全國　勒朋、梅蘭雄趁勢崛起　2027總統大選恐走向極左、極右兩極化｜消失的國界](https://youtu.be/8RdZIncUjRA) · 2026-12-02T11:00
+- [台灣棒球雙焦點！曾峻岳傳加盟大都會 17歲左投劉任右否認旅美傳聞｜消失的國界](https://youtu.be/5ZTeqemFYZ4) · 2026-12-02T10:16
+- [巴菲特辭世！「慈善午餐」成絕響 21次拍賣募得逾5300萬美元…祭鐵律「不談個股」4中國富豪仍花天價競標！堅持不投資沒把握標的…揭秘巴菲特一生僅買過「2檔中股」｜【國際特快車】消失的國界](https://youtu.be/EtgI8AFmnV0) · 2026-12-02T10:00
+- [人形機器人產業競逐升溫！中國機器人赴南韓擔任停車場指揮員 現代新一代Atlas迎戰市場｜消失的國界](https://youtu.be/WInRGHgeGhM) · 2026-12-02T09:02
+- [日女大生遭中國男推落軌身亡！民眾不捨放鮮花悼念 犯案內幕再曝光！嫌竟稱"怕痛"推人落軌 還多次踩點 日網怒轟冷血！加速日改革設置月台門｜消失的國界](https://youtu.be/aXWzEVK7A6w) · 2026-12-02T09:00
+- [日本流行語「璃來龍」奪冠！吉伊卡哇入榜 牛津年度代表字「AI垃圾宣傳」暴增1300%｜消失的國界](https://youtu.be/-o6Rr8kagUs) · 2026-12-02T08:47
+- [拷問12小時狂叫5盒披薩！黃仁勳聽證會頻回「不知道、不記得」 美議員不買單怒批：無法令人滿意｜消失的國界](https://youtu.be/2el9OClAgWw) · 2026-12-02T08:00
+- [美國會議員還原黃仁勳聽證會現場！馬拉松拷問逾11小時 黃仁勳快閃避媒體！議員怒轟「一問三不知」稱不識黃樂丈夫 否認晶片外流中國！12/3參院公開聽證再迎硬仗｜消失的國界](https://youtu.be/arVV-XW9Qag) · 2026-12-02T07:30
 
-## English with Us（12）
-- [各种特殊物品的英文怎么说？（一））#英语口语](https://youtu.be/jQEesJ-olAk) · 2026-12-01T16:43
-- [英语原声影子跟读（一）#英语口语](https://youtu.be/lXOEoXm9BCo) · 2026-12-01T15:51
-- [雅思口语高分与低分（一）#英语口语](https://youtu.be/fl_EYsoMd9w) · 2026-12-01T15:13
-- [速记6个万能句子（一）#英语口语](https://youtu.be/iGGS73kUSlc) · 2026-12-01T14:41
-- [慢速肯德基（KFC)点餐英语口语逐句精讲（一）--真实情景英语系列课程（2026年最新版-进阶版）](https://youtu.be/s9N-41CID5I) · 2026-12-01T14:30
-- [堵车英文怎么说#英语口语](https://youtu.be/_LyGuO8ULDo) · 2026-12-01T14:15
-- [字母F开头单词(二）-Lesson 28-词根词缀法速记一万词（大字版）-磨耳朵睡眠播放效果更好|英语学习](https://youtu.be/Yn0zfpUY5Uw) · 2026-12-01T14:00
-- [聊聊你的每天的生活-沉浸式每天十分钟英语播客听读（十四）-A1-B2水平-美国最高频日常用语5000句|磨耳朵睡眠播放效果更好](https://youtu.be/-VtN68LTpSM) · 2026-12-01T13:30
-- [沉浸式出入海关机场值机必会英语流利听读（一）-美国最高频日常用语3000句-每日生活英语（高频日常用语篇）](https://youtu.be/xMRDbL7-oVI) · 2026-12-01T12:30
-- [这些词的多义你都会几个?(一)#英语口语](https://youtu.be/GyiBvIRWuFc) · 2026-12-01T05:35
-- [做个人英文怎么说#英语口语](https://youtu.be/WlpuOkD4pII) · 2026-12-01T03:19
-- [所有衣服状态的英文（一）#英语口语](https://youtu.be/28yE80WkjWQ) · 2026-12-01T02:20
+## VS MEDIA Taiwan（13）
+- [台灣死囚走上刑場前吃什麼？ 最後一餐真的能想吃啥吃啥嗎？｜VS MEDIAｘ@rick_roams](https://youtu.be/zqGCn0iOi1U) · 2026-12-02T14:00
+- [「中共快倒了」喊幾十年沒倒？中國經濟越差中共反而越穩？｜VS MEDIAｘ@mynotebooks](https://youtu.be/OANipcVOrdA) · 2026-12-02T13:00
+- [站在道德高地卻成為罪惡幫兇？「左膠」為何如今越來越討人厭？｜VS MEDIAｘ@JERSON8964](https://youtu.be/MF9tcw6MMfo) · 2026-12-02T12:00
+- [幻想的總是最美好 #跑步｜VS MEDIAｘCaleb迦勒｜愛跑步的健身教練](https://youtu.be/SSN6kKNlEuY) · 2026-12-02T11:30
+- [房貸超寬鬆造就新青安斷頭潮？ 爸媽不會救！全台10大災重區曝｜VS MEDIAｘ@superzack](https://youtu.be/KFZdz0JBOGU) · 2026-12-02T11:00
+- [這服務我也想要 #好笑｜VS MEDIAｘCookie🍪台北推薦髮型師｜特殊色｜質感髮色｜接髮 x jnjn_season](https://youtu.be/WOzB9oPVr0I) · 2026-12-02T10:30
+- [10年感情被背叛怎麼找回自己？她靠這5方法走出崩潰重拾快樂｜VS MEDIAｘ@holan2024](https://youtu.be/F_qVnwb1zEY) · 2026-12-02T10:00
+- [吃飯10分鐘,拍照2小時🤣 #閨蜜｜VS MEDIAｘ苏韵菲 Yun Fei x Eevon 婉🧸✨](https://youtu.be/UEC9YZo-q18) · 2026-12-02T09:30
+- [最偉大的投資者巴菲特逝世 回顧他天崩開局逆轉成神的一生｜VS MEDIAｘ@abn2.0](https://youtu.be/G2du1NR7dlw) · 2026-12-02T09:00
+- [NONO入獄吹哨人小紅老師發聲 怒留重話：把地獄還給你｜VS MEDIAｘ@vvnews-vl3xf](https://youtu.be/v2EB-lAGozs) · 2026-12-02T08:00
+- [股神巴菲特辭世享耆壽96歲 生前狂捐600億仍排全球第7富｜VS MEDIAｘ@vvnews-vl3xf](https://youtu.be/DpUM0l9kjuY) · 2026-12-02T07:00
+- [還是跟朋友一起最好 #真實｜VS MEDIAｘLA VELA KL](https://youtu.be/ETzbu7fr688) · 2026-12-02T06:30
+- [財富自由其實不用死存錢？ 投資為耍廢的阿宅生活哲學！｜VS MEDIAｘ@hamr-lab](https://youtu.be/c26WicvClHk) · 2026-12-02T05:00
 
-## 王剑每日观察Kim's Observation（9）
-- [中国正在呈现王朝末年特征/新闻8分钟/王剑每日观察](https://youtu.be/j1pkeO3_pPs) · 2026-12-01T16:24
-- [中共出台跨境赌博新规 边控管束钱和人/王剑每日观察 #shortsfeed #shortsvideo #shortsviral](https://youtu.be/4OwLrTgDOkU) · 2026-12-01T07:34
-- [黄仁勋国会质询突生变数 川普英伟达股票交易引冲突质疑/王剑每日观察 #shortsviral #shortsvideo #shortsfeed](https://youtu.be/75wJpqdlB7g) · 2026-12-01T07:17
-- [川普政府警告美国企业中国营商风险 /王剑每日观察 #shortsvideo #shortsviral #shortsfeed](https://youtu.be/8S-B_ilpSS8) · 2026-12-01T07:04
-- [金正恩启程前往中国，开展首次对华国事访问/王剑每日观察 #shortsvideo #shortsviral #shortsfeed](https://youtu.be/Ht-V5KffX0c) · 2026-12-01T07:02
-- [胡春华表态风波 中共内讧加深/川普警告美国企业中国营商风险/金正恩启程访华/王剑每日观察/20261130](https://youtu.be/ETW5VHQ3OX0) · 2026-12-01T07:02
-- [华尔街日报调查 习近平高度集权导致国家治理瘫痪/王剑每日观察 #shortsvideo #shortsviral #shortsfeed](https://youtu.be/Wx0Jmf1QA0o) · 2026-12-01T03:03
-- [习近平下令地方政府化债 为什么地方债越化越多？/王剑每日观察 #shortsfeed #shortsvideo #shortsviral](https://youtu.be/QeGH96pOGZ8) · 2026-12-01T02:40
-- [美媒揭开习近平家族商业版图/王剑每日观察 #shortsviral #shortsvideo #shortsfeed](https://youtu.be/BigApcfbwHc) · 2026-12-01T02:07
+## English with Us（10）
+- [低调英文怎么说#英语口语](https://youtu.be/TsjtEfHUbuo) · 2026-12-02T19:31
+- [你英语听力问题到底出在哪儿?(一)#英语口语](https://youtu.be/HHW6esZtpIY) · 2026-12-02T18:56
+- [口语肌肉记忆练习（一）#英语口语](https://youtu.be/do9k6tBG_gE) · 2026-12-02T15:28
+- [进群英文怎么说#英语口语](https://youtu.be/MR_ijZkKDvQ) · 2026-12-02T14:50
+- [如何通过偷懒让发音更像母语者？(一）-完美纠正你的中式发音|](https://youtu.be/7QovT4fXErY) · 2026-12-02T14:30
+- [你听力差的真相（一）#英语口语](https://youtu.be/3CQeQ3ZwRuI) · 2026-12-02T13:54
+- [从无基础到地道口语你到底需要做些什么？-沉浸式每天十分钟英语播客听读（十六）-A1-B2水平-美国最高频日常用语5000句|磨耳朵睡眠播放效果更好](https://youtu.be/z8ngreGB6T8) · 2026-12-02T13:30
+- [多穿英文怎么说（一）#英语口语](https://youtu.be/KjoQpQZmYq4) · 2026-12-02T13:26
+- [沉浸式高频口语一问一答对话听读（八）-美国最高频日常用语3000句-磨耳朵睡眠播放效果更好](https://youtu.be/SRDyYyMSTUk) · 2026-12-02T12:30
+- [你的英语到底是美式的还是英式的？（二)#英语口语](https://youtu.be/jSSPPFhx05o) · 2026-12-02T04:48
 
-## 志祺七七（8）
-- [AI幫訂位！餐廳老闆超頭痛？｜志祺七七 Shorts #daily](https://youtu.be/ol_Zx2NGroM) · 2026-12-01T16:00
-- [美國公開大腳怪調查報告！？｜志祺七七 Shorts #daily](https://youtu.be/nelhdZPxNxI) · 2026-12-01T14:00
-- [牙刷用多久要換？｜志祺七七 #shorts #video](https://youtu.be/D1ntoz0pCF0) · 2026-12-01T13:00
-- [阿富汗女性看醫生不能用本名！？｜志祺七七 Shorts #daily](https://youtu.be/TOzxvFpYOyM) · 2026-12-01T12:00
-- [沒有紅綠燈的國家！？｜志祺七七 Shorts #daily](https://youtu.be/4le5VQQTaTk) · 2026-12-01T11:30
-- [普發現金可能弄垮台灣財政？那為何政治人物還越發越多？ft. 政大財政系教授 陳國樑《強者我朋友》EP 279｜志祺七七](https://youtu.be/8mfD6wXemw0) · 2026-12-01T11:00
-- [中國藝術家20年前批評毛澤東，遭回溯定罪判刑 3 年！😨｜志祺七七 Shorts #shasha](https://youtu.be/o9X5iK6nauc) · 2026-12-01T08:30
-- [陽明山公廁奪廁所界奧斯卡！？｜志祺七七 Shorts #daily](https://youtu.be/-U3lurAKLiQ) · 2026-12-01T04:00
+## 蘇宏生（8）
+- [【昴宿星】你就是造物主面向  ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/fb472frEQIU) · 2026-12-02T14:00
+- [【昴宿星】從逆境中創造順境  ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/56Rwn2h17JI) · 2026-12-02T13:45
+- [【昴宿星】停止外求，找到覺知 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/V-nt4HB67QI) · 2026-12-02T13:30
+- [【昴宿星】❤️告別匱乏 , 如何輕鬆吸引金錢豐盛？ ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/81E4jMDyCt8) · 2026-12-02T13:30
+- [【昴宿星】 真正開悟會自然流露 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/y1li14UaKcs) · 2026-12-02T13:15
+- [【昴宿星】很久的覺知 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/7cD333K0Vj0) · 2026-12-02T13:00
+- [【昴宿星】打開內在的感官 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/8dmvXB1LDHw) · 2026-12-02T12:45
+- [【昴宿星】高靈助你能量提升 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/nS60i_zxKAs) · 2026-12-02T12:30
 
-## 蘇宏生（7）
-- [【昴宿星】 閉上雙眼.看見高維 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/OPbebcD56VY) · 2026-12-01T13:45
-- [【昴宿星】向內尋找多美好 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/SsdBWJU37v8) · 2026-12-01T13:30
-- [【昴宿星】❤️睡覺真的只是關機嗎？讓夢幫你療癒與找靈感！ ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/kzvlGVB0f0Q) · 2026-12-01T13:30
-- [【昴宿星】啟動松果體 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/YFH2QYzGm6A) · 2026-12-01T13:15
-- [【昴宿星】 夢中修煉.提升次元 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/mKBshj5AL0Y) · 2026-12-01T13:00
-- [【昴宿星】高靈迎接你回家  ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/SYeJYKq15Q8) · 2026-12-01T12:45
-- [【昴宿星】不外求，向內找 ❤ 昴宿星光之使者與傳訊者蘇宏生，一起為您服務。#昴宿星 #覺醒 #開悟 #豐盛 #財富 #顯化 #namaste #星際種子](https://youtu.be/7tlBmaesbis) · 2026-12-01T12:30
+## 志祺七七（7）
+- [老公熬夜打電動！老婆下追殺令？｜志祺七七 Shorts #daily](https://youtu.be/hCiU4ReFvCc) · 2026-12-02T16:00
+- [AI短劇APP 也變詐騙工具！｜志祺七七 Shorts #daily](https://youtu.be/fQHANl5quXQ) · 2026-12-02T14:00
+- [數百份肉桂捲外送遭竊？店主報警發現外送員涉非法滯留😲｜志祺七七 Shorts #shasha](https://youtu.be/4TS0OFU8FVo) · 2026-12-02T13:01
+- [銅價創新高！日本神社屋頂遭竊？｜志祺七七 Shorts #daily](https://youtu.be/uRlE410BH24) · 2026-12-02T12:13
+- [樂高沉海三十年！成為尋寶目標！｜志祺七七 Shorts #daily](https://youtu.be/yAMIKqGnddM) · 2026-12-02T12:00
+- [一馬弊案貪污定讞，大馬前首相納吉卻獲特赦回家服刑！捲入全球最大貪腐案的他，憑什麼被寬恕？｜志祺七七](https://youtu.be/GTk3DZhxN5I) · 2026-12-02T11:11
+- [普發現金真的好嗎？｜志祺七七 Shorts #Highlight](https://youtu.be/yOFxmiSn3w4) · 2026-12-02T09:15
 
-## BBC News 中文（7）
-- [金正恩國事訪問中國  與習近平會晤－ BBC News 中文](https://youtu.be/bPwSV5fvq4I) · 2026-12-01T12:25
-- [西班牙大選變天  桑切斯八年執政終結－ BBC News 中文](https://youtu.be/NqN4uBsIXeg) · 2026-12-01T10:32
-- [金正恩乘防彈專列抵達北京－ BBC News 中文](https://youtu.be/jA-lhHf9Up8) · 2026-12-01T09:45
-- [巴基斯坦太空人以中文致謝 完成中國太空任務後返地球－ BBC News 中文 #中國](https://youtu.be/LPlAoi503wc) · 2026-12-01T08:00
-- [朝鮮元首金正恩「首次國事訪問」中國開始 － BBC News 中文](https://youtu.be/uOvOoKqUqG0) · 2026-12-01T05:59
-- [朝鮮領導人金正恩為什麼要訪問中國？－ BBC News 中文](https://youtu.be/PhufZEmTZ7A) · 2026-12-01T05:56
-- [韓國同性伴侶：「我們不需要任何人的允許，來慶祝彼此的愛」－ BBC News 中文](https://youtu.be/wf-wKA29Uf4) · 2026-12-01T03:00
-
-## 多伦多方脸（6）
-- [刘少奇学苏共反对个人崇拜，被毛泽东记恨](https://youtu.be/8JEbxb7moSA) · 2026-12-01T13:21
-- [苏联的经济崩溃是从排队买面包开始的](https://youtu.be/jvViqHwhXhc) · 2026-12-01T13:20
-- [中国p2p的暴雷与收场](https://youtu.be/hcjVWyRpSj4) · 2026-12-01T13:18
-- [温家宝的总理生涯，四万亿放水救市与救灾行动](https://youtu.be/CGCvzooTdAc) · 2026-12-01T07:24
-- [李克强对金融行业开放的态度，为P2P埋下隐患](https://youtu.be/4VIqjFz3KfM) · 2026-12-01T07:23
-- [刘少奇建国后成储君，却遭毛泽东钓鱼执法](https://youtu.be/vJhD0X7wztI) · 2026-12-01T07:22
-
-## 躺平叔带你了解真正的中国（6）
-- [政府救市无果房企却自嗨楼市又暴跌||得知被裁背着房贷高龄码农当场昏厥](https://youtu.be/y-1IP8Wg8l4) · 2026-12-01T13:15
-- [老公从深圳大厂年薪百万到杠杆炒股爆雷负债130多万，只用了几年时间，这个家恐怕要散了，我看错人了吗？](https://youtu.be/g3dHpVwVdag) · 2026-12-01T11:00
-- [中国今年底层经济的体感有多差||我在海滨旅游小镇，看见了经济寒冬的毛细血管](https://youtu.be/IRDFH9nLQgg) · 2026-12-01T09:00
-- [伊朗经济彻底崩盘货币拿秤来称||特朗普说以色列先确定老大再锤伊朗](https://youtu.be/z1b6mF-kCEQ) · 2026-12-01T07:00
-- [《穷忙族》值得看的纪录片：拼命与努力能致富吗？||同一台摄像机拍了二十年：努力，到底能不能翻身](https://youtu.be/UELPTF-q93E) · 2026-12-01T05:00
-- [一个揭黑自媒体人是怎么失踪的\失踪后又被污蔑涉黑被警方刑拘](https://youtu.be/WIVEb5l7KGA) · 2026-12-01T03:00
-
-## 蛋小黄（5）
-- [11月国内电影票房同比跌近八成，平均一场电影只卖两张票；网传红果被约谈，15万部剧被下架；什么叫中缅半程马拉松？跑出去，回不来](https://youtu.be/uoYq5fuhk0A) · 2026-12-01T16:20
-- [茶室美女老板，不是一般人能看的上的，A8老哥打起退堂鼓；女生有口癖，就能看出来比较中性，平时爱跟男生混在一起吗？](https://youtu.be/Ds_vU7zydIk) · 2026-12-01T13:56
-- [省级卫视集体躺平摆烂，除了抗日神剧就是神药广告，看似换了台；又像没换台；户子线下见面会，3000元一小时，需要报备吗？这能审批过吗？](https://youtu.be/KKS8uNgGYNg) · 2026-12-01T11:37
-- [“梭哈是一种智慧”“科比姓科”，成功学大师梭哈哥进苦窑进修；49万元的亲传弟子班，68万元的福布施课程，只能说韭菜太多，骗子不够用](https://youtu.be/fqnKObGKA7U) · 2026-12-01T08:55
-- [南京房价五年跌超五成，长三角主要城市，房价普遍腰斩；别墅区物业费也照样欠；加装电梯的雷是长期的，一二楼随时反悔堵门](https://youtu.be/i6I1U8WRNP4) · 2026-12-01T04:39
-
-## 影娱纪实社（5）
-- [🫢😭 #WhereTheMaskEnds #嫁金钗 #田曦薇 #TianXiwei #闫桉 #YanAn #shorts #chinesedrama](https://youtu.be/Gc438mUmVso) · 2026-12-01T14:00
-- [「牆內封殺」當年太敢講了！四位大咖大談中美差距！如今回頭再看，每一句都精準應驗到讓人頭皮發麻！#圆桌派 #许子东 #马家辉 #梁文道  #观复嘟嘟 #马未都 #影娱纪实社](https://youtu.be/UcOFLcnbBog) · 2026-12-01T13:00
-- [🫢🫢 #WhereTheMaskEnds #嫁金钗 #田曦薇 #TianXiwei #闫桉 #YanAn #shorts #chinesedrama](https://youtu.be/4it8qhQP25g) · 2026-12-01T13:00
-- [小心老本被掏空！退休族6大浪費錢習慣曝光！很多人天天都在犯，越省越窮還蒙在鼓裡！#圆桌派 #许子东 #马家辉 #梁文道  #观复嘟嘟 #马未都 #影娱纪实社](https://youtu.be/m-k-Y6Io85M) · 2026-12-01T12:30
-- [如果有一天父母走了，晚年兄弟姊妹結仇了，不要難過！只需要做好這3件事，看完就懂了！#圆桌派 #许子东 #马家辉 #梁文道  #观复嘟嘟 #马未都 #影娱纪实社](https://youtu.be/mKBWVY-FbkM) · 2026-12-01T12:00
-
-## 王志安 （5）
-- [隐瞒十年的服刑者之死！｜王局拍案20261201](https://youtu.be/8JGQsXoCb0s) · 2026-12-01T13:00
-- [44年来第一次：金正恩以“国事访问”抵达北京，现场画面全记录 【新闻特写】](https://youtu.be/7XaYllWb6Mc) · 2026-12-01T11:23
-- [周春卫再嫁办绿卡面谈完当场被捕](https://youtu.be/LcMVxP3Gjo0) · 2026-12-01T08:13
-- [周春卫的反共宣言是被抓之后才写的](https://youtu.be/A1p1sRzZk9I) · 2026-12-01T07:12
-- [“以为制造骚乱就能见到妈妈”——东京JR车站发生推人致死案，中国籍男子被捕｜新闻特写20261201](https://youtu.be/_efAU12kSG4) · 2026-12-01T07:00
+## 美国之音中文网（5）
+- [VOA今日焦点 (2026年12月2日) 黄仁勋首日闭门问询 承认英伟达部分芯片被转运至中国](https://youtu.be/tWJ5f3mRV5c) · 2026-12-02T22:19
+- [黄仁勋赴国会参加闭门质询](https://youtu.be/THlfhyRMbT0) · 2026-12-02T21:55
+- [股神谢幕  留下的不只财富](https://youtu.be/M0WTuZEI1Dc) · 2026-12-02T14:33
+- [首次21响礼炮、国宾规格接待金正恩 北京图朝鲜什么？](https://youtu.be/EhV3qpnDz08) · 2026-12-02T11:32
+- [美议员说黄仁勋的作证只是长期调查的开始](https://youtu.be/H95P9Nj9JQs) · 2026-12-02T05:13
 
 ## 箭厂ArrowFactory Doc（5）
-- [Kim Jong Un arrives at the Great Hall of the People](https://youtu.be/gVmTXzu4Af8) · 2026-12-01T11:51
-- [China–Myanmar half marathon introduces mandatory GPS tracking](https://youtu.be/lSm-RphU_a0) · 2026-12-01T07:54
-- [Balloon fireworks go off early at Myanmar festival](https://youtu.be/ES1BpSJJy00) · 2026-12-01T05:43
-- [South Korean test-taker says AI helped him cheat to a perfect score](https://youtu.be/HOSOrP3QuoI) · 2026-12-01T05:11
-- [Kim Jong Un heads to China by train for state visit](https://youtu.be/RhpCGwAFzFM) · 2026-12-01T02:44
+- [China’s Xibei closes its LA restaurant after a year abroad](https://youtu.be/hStXK_8Wo4Q) · 2026-12-02T14:57
+- [British actor Michael Caine dies at 93](https://youtu.be/BruPMJMuq68) · 2026-12-02T13:31
+- [Legendary investor Warren Buffett dies at 96](https://youtu.be/TP4Z2oqpx20) · 2026-12-02T08:17
+- [Parked EV burns to a shell overnight in China’s Hangzhou](https://youtu.be/TXsHtSQgpB8) · 2026-12-02T07:15
+- [Nvidia’s Jensen Huang faces hours of questioning on Capitol Hill](https://youtu.be/i1GC2XxCRWo) · 2026-12-02T06:53
 
-## 清一色-幽默油条喜剧（5）
-- [“要么跟他在一起，要么把他拉黑！” 现场发视频表白直接成功了 #脱口秀 #幽默油条脱口秀 #清一色正能量](https://youtu.be/I0zvSX-Ghgw) · 2026-12-01T11:00
-- [带你足不出户看非洲人 #脱口秀 #清一色脱口秀 #幽默油条喜剧 #清一色演出 #清一色名场面](https://youtu.be/NuinedknZJI) · 2026-12-01T10:17
-- [向黑皮劳斯并拢 #脱口秀 #幽默油条喜剧 #清一色脱口秀 #脱口秀互动 #幽默油条脱口秀](https://youtu.be/RB3gVrUYzJc) · 2026-12-01T09:38
-- [爱心不缺席，西安见哦～ #脱口秀 #幽默油条脱口秀 #幽默油条清一色 #清一色脱口秀 #清一色演出](https://youtu.be/sE0xv43Om_8) · 2026-12-01T03:28
-- [我以为我是苏妲己原来是黄鼠狼！ #脱口秀 #幽默油条脱口秀 #清一色脱口秀 #清一色演出 #清一色名](https://youtu.be/2gYAlyFkM1g) · 2026-12-01T03:27
+## 影娱纪实社（5）
+- [😍😍 #WhereTheMaskEnds #嫁金钗 #田曦薇 #TianXiwei #闫桉 #YanAn #shorts #chinesedrama](https://youtu.be/hbWUecNZpwQ) · 2026-12-02T14:00
+- [巴菲特深夜逝世！留下1500億遺產如何分配？過去20年捐的錢全給了蓋茲，今年為何突然一分都不給了？難道早有預兆？#圆桌派 #许子东 #马家辉 #梁文道  #观复嘟嘟 #马未都 #影娱纪实社](https://youtu.be/z7UNj_BSp-A) · 2026-12-02T13:00
+- [😍😍😍 #WhereTheMaskEnds #嫁金钗 #田曦薇 #TianXiwei #闫桉 #YanAn #shorts #chinesedrama](https://youtu.be/4TSNxZ-2gsk) · 2026-12-02T13:00
+- [人一旦老了，就會明白：其實人生毫無意義！大師戳破真相：早看早開悟！別等躺上病床才徹底悔斷腸！#圆桌派 #许子东 #马家辉 #梁文道  #观复嘟嘟 #马未都 #影娱纪实社](https://youtu.be/InUHrZ7DbFk) · 2026-12-02T12:30
+- [您是有多好命，才能看到此文！人死前必須知道的秘密：旅行能夠改變人生？ ！我整整看了五遍，刷新三觀！#圆桌派 #许子东 #马家辉 #梁文道  #观复嘟嘟 #马未都 #影娱纪实社](https://youtu.be/OIFfoXqq9RE) · 2026-12-02T12:00
 
-## Car Club汽车试驾汇（5）
-- [试驾完全新领克900L后，我想问它会被名字耽误吗？](https://youtu.be/cqg99CouPIM) · 2026-12-01T08:59
-- [如果你以为全新领克900L只是加长那就想简单了！](https://youtu.be/d1c6K2gLSn0) · 2026-12-01T07:11
-- [一口气看完2026广州车展各价位段新能源车](https://youtu.be/DLRNBaJIT7U) · 2026-12-01T06:55
-- [深度试驾领克900L：大七座SUV也谈操控？](https://youtu.be/stmlPteBzdo) · 2026-12-01T04:32
-- [试驾全新领克900L：大车不“大”](https://youtu.be/dN7b1nkHA6M) · 2026-12-01T03:35
+## 躺平叔带你了解真正的中国（5）
+- [杭州楼市下跌将闷杀一众炒房客||苏州95后失业了还有100多万房贷彻夜难眠](https://youtu.be/p-cAekN5O44) · 2026-12-02T13:00
+- [机器人老股六折甩卖没人接盘||硬科技一级市场融资也要崩盘了](https://youtu.be/Ommihr2J6zs) · 2026-12-02T11:00
+- [中国工人在国外对自己老板掀起了罢工||牛马跪久了出国要先学会站起来](https://youtu.be/k8pbsV4wCqQ) · 2026-12-02T09:00
+- [领失业金的人翻倍为什么失业率没涨||中国城镇调查失业率已成就业难的遮羞布](https://youtu.be/DSI3O8lVxuY) · 2026-12-02T07:00
+- [珠海换救火队长也挡不住华发暴雷||地方债越化越多急需韭菜跑步进场](https://youtu.be/H3R1vWjQSq0) · 2026-12-02T05:00
+
+## BBC News 中文（5）
+- [BBC記者如何跟隨普京報導中美俄峰會－ BBC News 中文](https://youtu.be/cRNctCmJC-0) · 2026-12-02T12:00
+- [中國男子涉嫌在東京將女學生推下鐵軌被捕－ BBC News 中文](https://youtu.be/hBv1vsRzMQ8) · 2026-12-02T11:06
+- [巴菲特逝世：從報童到股神，一位非典型的億萬富豪－ BBC News 中文](https://youtu.be/yKx_i6US5gE) · 2026-12-02T09:44
+- [鄭麗文鞠躬道歉 稱選舉結果未符合預期－ BBC News 中文 #台灣](https://youtu.be/n7fk3AB4C4o) · 2026-12-02T09:25
+- [西班牙遊樂場地下驚見大型大麻種植場－ BBC News 中文](https://youtu.be/N-I_UyMSqNM) · 2026-12-02T09:00
+
+## 柏格醫生中文 健康知識（4）
+- [別犯這些錯誤！尤其50歲以後,重要營養素療法,柏格醫生 Dr Berg](https://youtu.be/aSRjl6nAbE8) · 2026-12-02T21:30
+- [吃太多糖7個警訊,預防糖尿病,柏格醫生 Dr Berg](https://youtu.be/Hnps96rvLbc) · 2026-12-02T21:15
+- [第一名抗癌食物,自然療法,柏格醫生 Dr Berg](https://youtu.be/gMaeC6OlhXs) · 2026-12-02T21:00
+- [2級脂肪肝怎麼辦？必吃8大護肝食物＋避開4大脂肪肝主因，從飲食改善中度脂肪肝！](https://youtu.be/j3jn5H1Xdyw) · 2026-12-02T21:00
 
 ## Fashion Channel（4）
-- [BOLTAD Barcelona 080 Spring 2027](https://youtu.be/3lyR4CRl14I) · 2026-12-01T14:00
-- [LIVE NOW - FASHION CHANNEL BEST OF 2026](https://youtu.be/o9nkq4S4-2c) · 2026-12-01T10:26
-- [NICKELODEON KID'S CHOICE AWARDS 2026 Red Carpet Style - 4K](https://youtu.be/gpllUj6RAv8) · 2026-12-01T09:00
-- [Vintage in Pills GUY LAROCHE Spring 2005 Paris - Fashion Channel](https://youtu.be/JZVotEFnI1Q) · 2026-12-01T03:00
+- [APRICOT | GLITZ AFRICA FASHION WEEK 2026 #shorts #africa #fashion](https://youtu.be/YAr3g_4JUfI) · 2026-12-02T20:00
+- [ANTHONY RUBIO Canine Couture 2026 Los Angeles](https://youtu.be/jScb_fExBws) · 2026-12-02T17:30
+- [BENAVENTE Barcelona 080 Spring 2027](https://youtu.be/_LoEPPM_X4s) · 2026-12-02T14:00
+- [ANA BEATRIZ CORTES Models FW 2026 - 4K](https://youtu.be/PlvpDacjfC8) · 2026-12-02T09:00
 
-## 饭团🍙元宇宙比特币（4）
-- [大陸手機號也能註冊幣安，手機瀏覽器就能搞定](https://youtu.be/IzIUT4IQE_c) · 2026-12-01T12:00
-- [買幣別用銀行卡！支付寶「事前攔你」，銀行卡「事後凍你」](https://youtu.be/5Zor0iXP70Q) · 2026-12-01T09:00
-- [幣安被黑，歐易安全嗎？紐交所老闆砸2億美元入股](https://youtu.be/eFSs1YanSiM) · 2026-12-01T06:00
-- [币安教程2026：币安注册、苹果手机下载币安、大陆身份证实名认证、支付宝买USDT、币安美股SpaceX怎么买、卖U出金全流程，币安被盗63亿美元安全吗](https://youtu.be/prmAU4Xx54w) · 2026-12-01T04:00
+## 蛋小黄（4）
+- [家庭背景不好，不甘于平凡，又想翻身，婚恋主播建议网友直接走弯路；211理工科女研究生，在校期间做过娱播，临近毕业现在想找科技新贵](https://youtu.be/SgmMDk6D5_4) · 2026-12-02T15:58
+- [网传2027届秋招缺口747万，前些年扩招欠下的债总要还的；为什么现在失业不上班的人这么多，社会还算稳定？底层饿不死也好不起来](https://youtu.be/t9ySZLCav2A) · 2026-12-02T09:23
+- [东京中国留学生的恶性案件，国内有些媒体真是脸都不要了；新闻三要素是什么，“跌入”和“推入”那意思能一样吗？变了法宣传日本很危险是吧](https://youtu.be/nH6n5Pz-o1g) · 2026-12-02T07:33
+- [学区房从220万跌到89万，房价跌回十年前，割肉是一种智慧；哈尔滨一初中2026级新生仅3人，全校才23个学生，10年后房子找谁接盘](https://youtu.be/x2GS34TgMbY) · 2026-12-02T04:48
 
-## 峰哥Fege（3）
-- [林森北路出大事！遊戲糾紛約線下見面？受害者緊急送醫！｜峰哥](https://youtu.be/aP-1ui5G5MA) · 2026-12-01T16:32
-- [這什麼性騷擾教學？｜峰哥](https://youtu.be/9xTRsXoL4w8) · 2026-12-01T14:40
-- [實況主羅傑跟薛喜又出招了？｜峰哥](https://youtu.be/TjpHR2kazS4) · 2026-12-01T09:58
+## 姜胡说（3）
+- [赚钱靠的是笨功夫 你有没有发现，越聪明的人越赚不到钱？不是笨人运气好，是聪明人第一反应都是"我怎么涨粉、怎么把课卖出去"，而笨人笃信一件事：能帮别人解决问题、让别人变好，钱是副产品。我前几年...](https://youtu.be/NA4IR_mCRfo) · 2026-12-02T21:12
+- [很菜也能做IP 有人问，网上有人打假你，要不要硬刚？不用。我是中专生，这事我很早就说了，有日期。我一直说自己很菜，也没说过自己厉害。打假要找到一个"你声称A、实际B"的落差。我能被打的东西全...](https://youtu.be/FGFl3zJoUZY) · 2026-12-02T13:58
+- [把努力攒成资产 你有没有发现，很多人能力强、也勤奋，每天累得不行，却总攒不下东西？因为他做的是归零的事。有个老伙计设计能力很强，一个项目接一个项目。每个项目做一两个月，交付、结账，然后归...](https://youtu.be/MZYJza__A1A) · 2026-12-02T13:42
 
 ## The Daily Show（3）
-- [Jon Stewart recaps NYC’s belated Thanksgiving parade, vengeful turkeys, and Aaron Rodgers’s rant](https://youtu.be/Q0NfwN-oN2U) · 2026-12-01T16:26
-- [Ava DuVernay Explains the 14th Amendment’s Relevance Today | The Daily Show](https://youtu.be/7Qvt1Rr-hlI) · 2026-12-01T04:32
-- [Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show](https://youtu.be/tlDIuljqDvw) · 2026-12-01T04:01
+- [America is only 12 hours ahead of China in the AI race? Isn’t that just the time difference?](https://youtu.be/jrlwEg3G8sk) · 2026-12-02T19:03
+- [Three cheers for Chuck Schumer! Hip hip... needs replacement! #dailyshow](https://youtu.be/UeAwih0ygMc) · 2026-12-02T16:01
+- [Ko$ta Doing Business: A Very Merry Biz-Mas Cash-tacular! | The Daily Show](https://youtu.be/bPDAorhq9fY) · 2026-12-02T12:22
 
 ## Crypto Banter（3）
-- [Bitcoin's Next Leg Up Has Started! (How High Will It Go?)](https://youtu.be/KSnVowQDV2E) · 2026-12-01T14:59
-- [I’ve Set A Goal To Turn $3K Into $10K Trading (Trading Challenge)](https://youtu.be/8iMVNDidIj0) · 2026-12-01T14:09
-- [CAUTION: Will BITCOIN Avoid Capitulation? [Here's The Facts]](https://youtu.be/pPISNpDzyno) · 2026-12-01T07:53
-
-## 美国之音中文网（3）
-- [黄仁勋到国会接受问询](https://youtu.be/B1_naWvPZPU) · 2026-12-01T14:13
-- [选后“登陆”第一人！陈玉珍急向北京输诚？](https://youtu.be/_tlVqNs7Zmo) · 2026-12-01T13:00
-- [从闭门问询到公开听证 黄仁勋本周迎来国会考验](https://youtu.be/Tdmc_88bG_o) · 2026-12-01T03:16
+- [Miss This Bitcoin Buying Window and You'll Regret It!](https://youtu.be/jrD_gXL4Dxs) · 2026-12-02T15:18
+- [Why You Should Be Scared of the December Market](https://youtu.be/8FJrLmHjlVs) · 2026-12-02T11:02
+- [TRAP: Don't Be Fooled! [This Happens Next For Bitcoin]](https://youtu.be/hNcjNnT097U) · 2026-12-02T07:44
 
 ## 纪实Talk（3）
-- [🥹😭#WhereTheMaskEnds #嫁金钗 #田曦薇 #TianXiwei #闫桉 #YanAn #shorts #chinesedrama](https://youtu.be/nKs3-OmfGVc) · 2026-12-01T14:00
-- [😭😭😭#WhereTheMaskEnds #嫁金钗 #田曦薇 #TianXiwei #闫桉 #YanAn #shorts #chinesedrama](https://youtu.be/fxWx4eo7Axg) · 2026-12-01T13:00
-- [海南慘狀驚人！「世界級」自貿港這次徹底完蛋了？封鎖一年，反差震撼三觀！實地畫面看完讓全網都沉默了！#激荡中国  #中美關係 #国际新闻 #圆桌派 #历史 #聊天 #纪实 #窦文涛 #马未都](https://youtu.be/m1GZKG9TJ0A) · 2026-12-01T12:00
+- [🫢🫢🫢#WhereTheMaskEnds #嫁金钗 #田曦薇 #TianXiwei #闫桉 #YanAn #shorts #chinesedrama](https://youtu.be/oPQrLWwmXzk) · 2026-12-02T14:00
+- [🤣#WhereTheMaskEnds #嫁金钗 #田曦薇 #TianXiwei #闫桉 #YanAn #shorts #chinesedrama](https://youtu.be/-9ayjDpcDrM) · 2026-12-02T13:00
+- [巴菲特96歲逝世！臨終遺言曝光，值得你反覆看10遍！真正讓人變有錢的，關鍵就這幾件​​事！看完我都哭了！#圆桌派 #许子东 #马家辉 #梁文道  #观复嘟嘟 #马未都 #纪实talk](https://youtu.be/cKgrMw03OCE) · 2026-12-02T12:00
 
-## 大家车言论【官方频道 欢迎订阅】（3）
-- [《驾值观》番外：走进价值连城的莲花私藏馆【大家车言论】](https://youtu.be/-8mXDGYsEIY) · 2026-12-01T10:00
-- [雷克萨斯新物种【大家车言论】](https://youtu.be/tAO0ZUst9qI) · 2026-12-01T09:00
-- [广州立交+电鸡大军，15万级智能驾驶辅助敢这么开【智能车研究所】 #辅助驾驶 #天枢领航智行中国 #长安启源Q06 #智闯羊城](https://youtu.be/WHJfODF7ZwU) · 2026-12-01T08:01
+## 饭团🍙元宇宙比特币（3）
+- [歐易開了這個，盜號也提不走你的幣](https://youtu.be/7Jo4vieAAeA) · 2026-12-02T12:00
+- [Bitget用手機瀏覽器註冊，大陸手機號直接能用](https://youtu.be/Ujk9y-B17VQ) · 2026-12-02T09:00
+- [明明1：1掛鉤美元，買USDT卻貴6分錢？真相藏著抄底訊號！](https://youtu.be/E3ah_sTc8IQ) · 2026-12-02T06:00
+
+## 清一色-幽默油条喜剧（3）
+- [你再不跟她结婚，她就要嫁给钱了！#脱口秀 #清一色脱口秀 #幽默油条喜剧 #清一色演出 #清一色名场](https://youtu.be/Z3DMG9axCVQ) · 2026-12-02T11:00
+- [带你足不出户看非洲人 #脱口秀 #清一色脱口秀 #幽默油条喜剧 #清一色演出 #清一色](https://youtu.be/aBUHxoehnxk) · 2026-12-02T10:07
+- [活到三四十岁就会变成我们这样 #脱口秀 #清一色脱口秀 #幽默油条脱口秀 #清一色演出](https://youtu.be/1vWPAYYU5Q4) · 2026-12-02T10:04
 
 ## 小宇宙儿（3）
-- [阳人阴差是一种天命吗？ #小宇宙儿# #拾玖邑](https://youtu.be/IIGdddZQcEk) · 2026-12-01T04:00
-- [很多门派是有师傅传承的吗？ #小宇宙儿# #拾玖邑](https://youtu.be/DCPAilYpogM) · 2026-12-01T03:45
-- [如何获得给人看卦的合法身份？ #小宇宙儿 #拾玖邑](https://youtu.be/dv5QdYfGzwc) · 2026-12-01T03:30
+- [Chatgpt算概率为什么不背因果？ #小宇宙儿# #拾玖邑](https://youtu.be/rtsHKUqLQL8) · 2026-12-02T08:44
+- [打卦只靠术数 不靠感知 这样安全吗？ #小宇宙儿# #拾玖邑](https://youtu.be/RCkHqi4I-jQ) · 2026-12-02T08:40
+- [星座、塔罗这种比较“轻”的算命 也算动因果吗？ #小宇宙儿# #拾玖邑](https://youtu.be/8QRa9mDQPKw) · 2026-12-02T08:30
 
-## 梅大师飞越美中（2）
-- [【字幕版沪语街拍】周五晚上逛长乐路，怎么冷冷清清？上海宁统统动迁特了！](https://youtu.be/BiPCG6UPe-o) · 2026-12-01T16:30
-- [中山游记：跟中年少女逛孙中山纪念堂](https://youtu.be/9r9iMWoxurQ) · 2026-12-01T15:45
+## Altcoin Daily（2）
+- [Is the Bitcoin Bottom In? Crypto Expert REVEALS Top 5 Coins (Ethereum, Solana, Sui)](https://youtu.be/-RKgdxUU23g) · 2026-12-02T20:36
+- [Crypto to $10 Trillion by 2032](https://youtu.be/umZEjA05utI) · 2026-12-02T17:39
 
-## 才子情感（2）
-- [男人最怕第三者做什麼？](https://youtu.be/2es6IBNb10k) · 2026-12-01T15:45
-- [發現男人背叛後，原配一定要給自己上這四把鎖](https://youtu.be/h5aSazySNlM) · 2026-12-01T08:00
+## 硬核刘大（2）
+- [哈尔滨一所初中2026级新生仅3人，全校23人！黑龙江已成地球生育率地板！人口下降的好处，来的真快！ ｜中国人口｜黑龙江｜东北｜出生率｜生育率](https://youtu.be/YdM4DueXXCk) · 2026-12-02T19:46
+- [股市巴菲特走了！他留给普通人的最后忠告，很多人听了会沉默！付鹏：别盲目学巴菲特！不是所有国家的股市，都有诞生股神的土壤！ ｜巴菲特去世｜股神](https://youtu.be/mj-n1EYZv-4) · 2026-12-02T17:01
 
-## Positive Energy Meditation Music（2）
-- [Remove Toxic Thoughts - Tibetan Healing Sounds - Drives Away All Bad Energy](https://youtu.be/ezgD_Y573S8) · 2026-12-01T15:00
-- [Stop Overthinking • Tibetan Healing Sounds • Release Negative Thoughts](https://youtu.be/yIxbuu5oPZg) · 2026-12-01T07:12
+## 沉醉的小五狼（2）
+- [如何面对自己的人格面具？#独立思考 #人格面具  #内耗 #自洽 #心理学](https://youtu.be/KNPSCAjInqI) · 2026-12-02T16:00
+- [许飞厉娜间的爱恨情仇！ #独立思考 #许飞 #厉娜 #后会友期 #情感](https://youtu.be/r-taSnQSV7Y) · 2026-12-02T10:24
 
-## Alan Chen（2）
-- [3.5万亿合并，一股特斯拉换几股？](https://youtu.be/mV3Vyw29mJw) · 2026-12-01T14:30
-- [星舰连载 第28集｜输掉登月订单的那家，宇航员却先进了它的舱](https://youtu.be/VvY6CZ20lGQ) · 2026-12-01T03:00
+## IM codes - the IM for agents（2）
+- [Claude banned my account—and somehow I ship faster now.](https://youtu.be/QX5f9PzWExE) · 2026-12-02T15:20
+- [Claude Banned My Account — I Ship Faster Now  with My Own AI Workbench](https://youtu.be/60d737arAdw) · 2026-12-02T12:03
 
-## 黑男邱比特（2）
-- [黑男邱比特 : 競技啦啦隊女孩VS健身教練｜Street Matchmaking｜길거리 매칭｜ストリートマッチング](https://youtu.be/HTrdwpI54TQ) · 2026-12-01T14:30
-- [紅酒少女信義穿搭 @一時找不到IG](https://youtu.be/CStKLTyeKbo) · 2026-12-01T12:00
-
-## 诚阅 ChengYue（2）
-- [调用全球第一，DeepSeek重磅进展](https://youtu.be/bvDJgHzN8Ek) · 2026-12-01T13:04
-- [荷兰造反美国？反对光刻机禁令！](https://youtu.be/nD4obNav-ko) · 2026-12-01T06:38
-
-## Empti Music |Healing Music for Sleep & Mindfulness（2）
-- [4096Hz Crystal Energy: Cleanse Your Aura Fast](https://youtu.be/6aLuRIchBlo) · 2026-12-01T13:00
-- [Pure Crystal Energy 4096Hz: Aura Cleansing & Deep Healing](https://youtu.be/OoWkzCjuxM8) · 2026-12-01T04:00
-
-## 百靈果News（2）
-- [The KK Show 389 - 半夜喝醉被丈母娘趕出家門 王陽明 (CC AI字幕)](https://youtu.be/19hJOAhjIRg) · 2026-12-01T13:00
-- [黃樂是白手套不是間諜？！#黃仁勳 #nvda #spy](https://youtu.be/-TQn6uuGVkE) · 2026-12-01T04:00
-
-## Godspeed Sleep-Relaxing-Healing music（2）
-- [【睡眠用BGM・寝落ち】ぐっすり眠りたい夜に聴いてほしい　リラックス効果の高い睡眠用熟睡音楽　心身の疲労を回復　自律神経を整える音楽 #568](https://youtu.be/zcNy1e1Bj40) · 2026-12-01T13:00
-- [🔴本当によく眠れる【睡眠音楽・即効性あり】心身の緊張が緩和、ホルモンバランスが整う、自律神経が整う、ストレス解消、すごい効果！深い眠り【睡眠用bgm・リラックス音楽・眠れる音楽・癒し音楽】LIVE](https://youtu.be/jVP84Gpjy5I) · 2026-12-01T11:10
-
-## Du Wen 内蒙古杜文（2）
-- [护照战！薛健宣布放弃政庇与中共跨境镇压套路｜互动直播的副本](https://youtu.be/eijxYYBp0js) · 2026-12-01T12:24
-- [护照战！薛健宣布放弃政庇与中共跨境镇压套路｜互动直播](https://youtu.be/Oe35Z0oxXO8) · 2026-12-01T12:09
+## Tourister（2）
+- [London, England 🇬🇧 — RAIN 🌧️ Walking Tour](https://youtu.be/pHhgUA2Zv64) · 2026-12-02T15:00
+- [LONDON ENGLAND 🏴󠁧󠁢󠁥󠁮󠁧󠁿- CHRISTMAS 🎄 Walking Tour](https://youtu.be/DHCXsXJ7J-M) · 2026-12-02T13:53
 
 ## 尉遲大官人（2）
-- [中国县城第一支柱产业竟是发工资！公务员经济迎来收账日；事业编网传到手仅剩2000多，体制外有人两年没领工资，老板和员工竟然不离不弃！](https://youtu.be/D_9OxLWmCpU) · 2026-12-01T12:22
-- [AI短剧疯狂内卷一年：越卷越亏，越努力，越倾家荡产；中國影視圈遭遇AI大屠殺！老闆自費上班，導演重新當學徒，演員淪為外賣員！](https://youtu.be/2KdCksUTAlg) · 2026-12-01T06:05
+- [短剧男主角也开始讨薪了！两天拍近百场戏，2000元片酬拖欠近5个月；没戏拍就去送外卖，12小时仅剩15元！](https://youtu.be/n3nmLdgZJyQ) · 2026-12-02T13:34
+- [280万的房子跌到120万，卖房还得借十几万！四套房全面腰斩，北京海淀跌掉400万；东京核心区连跌半年，全球楼市风向突变！](https://youtu.be/yREzI9UBdPc) · 2026-12-02T09:36
+
+## 攝徒日記Fun TV（2）
+- [中國留學生鬧大了！引發斷交風波？推19歲東京少女落軌，日本民眾上街抗議，包圍中共大使館，北京緊急封殺](https://youtu.be/ArqmFR2631k) · 2026-12-02T13:27
+- [中國留學生崩潰！推日本女大生落軌，全中國炸鍋，別給祖國丟臉，回來判刑入獄 #shorts](https://youtu.be/VQgRB4V-dps) · 2026-12-02T09:21
+
+## 北美程序猿（2）
+- [她不会开车,却说出只有铁路地图才有的法国村名 #Shorts](https://youtu.be/CJyH2ne3nmk) · 2026-12-02T12:27
+- [英国最大飞艇R101撞山，54人里只活下来6个——48小时后那场想联络柯南·道尔的降灵会，女灵媒开口说的却是升力数字](https://youtu.be/uGim6KrLTTo) · 2026-12-02T09:27
 
 ## 雙生紫焰Violet Flames（2）
-- [揭開「延遲滿足、延遲享樂」的誤謬 #雙生紫焰 #莫子 #富足 #生命本質 #宇宙真相](https://youtu.be/pp72hpDUS_o) · 2026-12-01T12:00
-- [守護，不一定看得見 #摩利支天 #灌頂 #守護 #摩利支天菩薩 #聖物 #防災 #九紫離火 #莫子 #雙生紫焰](https://youtu.be/35UatdUaYzU) · 2026-12-01T10:30
+- [真正的滿足，只在此時此刻 #延遲滿足  #莫子 #雙生紫焰 #自我成長 #生命本質 #顯化 #宇宙真相  #真正的滿足](https://youtu.be/GOjT1Xu3Qec) · 2026-12-02T12:00
+- [害怕的時候，有人伸手 #二十一度母 #灌頂 #慈悲 #度母 #聖物 #防災 #九紫離火 #莫子 #雙生紫焰](https://youtu.be/l4JvseEMLYA) · 2026-12-02T10:30
 
-## 温馨VINCY（2）
-- [南山科創觀察：一項技術從路演走到我們身邊，要過幾道關？Inside Nanshan’s Tech Scene #NanshanShenzhen #NextStar #ChinaHiTechFair](https://youtu.be/qgZHo-c99Cs) · 2026-12-01T11:45
-- [高交會上的龍華：買家一開口就問「多少起訂」Longhua at the China Hi-Tech Fair  #shenzhen #longhua #IndustrialClusters](https://youtu.be/Gyex9LmI_MM) · 2026-12-01T11:01
+## PanSci 泛科學（2）
+- [隔熱紙選黑的會更熱？ft.中華顧問工程司](https://youtu.be/eAyGZcmzxmQ) · 2026-12-02T11:00
+- [精子宅急便？RNA 這樣搭便車](https://youtu.be/6_3Sfl71-_I) · 2026-12-02T10:00
+
+## 天下文化（2）
+- [認識巴菲特生平最具權威的傳記](https://youtu.be/rLrZNeoBC5o) · 2026-12-02T10:35
+- [股神巴菲特辭世　享壽96歲](https://youtu.be/9ddJ5NG3pSA) · 2026-12-02T07:27
+
+## 董DD在尼泊尔正版（2）
+- [两日期限一到翠花清早堵门！带进口巧克力约见出租屋，这次非要讨个明确答复！【董DD在尼泊尔正版】](https://youtu.be/fXCj2-MMq4k) · 2026-12-02T10:00
+- [19岁助理工作一年突然表白求婚！我只想搞钱暂时没考虑，双方陷入冷静期！#尼泊尔 #尼泊尔生活](https://youtu.be/OsB0kVaUfh0) · 2026-12-02T10:00
+
+## 宇哥侃故事（2）
+- [史上最另类的越狱电影，另类又爆笑，堪称旷世奇片！《逃狱三王P2》【宇哥】](https://youtu.be/UQrk2dAD_Lg) · 2026-12-02T10:00
+- [史上最爽越狱喜剧猛片！炸裂又爆笑，网友：堪称旷世奇片！《逃狱三王P1》【宇哥】](https://youtu.be/lRBNDv4U240) · 2026-12-02T10:00
 
 ## 十萬個品牌故事 100k Brand Stories（2）
-- [【十萬品牌故事】偽裝成國貨的美國品牌，中國獲利30多年（味好美）](https://youtu.be/XGT4615x5EY) · 2026-12-01T10:00
-- [【十萬品牌故事】從“技術巔峰”到破產困境，柔宇之死，原因何在？](https://youtu.be/k-znzxyGBOE) · 2026-12-01T10:00
+- [【十萬品牌故事】雙11瘋狂購物背後，是一部中國自研技術的成長史！（阿里雲）](https://youtu.be/N_HarY1twkE) · 2026-12-02T10:00
+- [【十萬品牌故事】網紅奶茶和火鍋店聯手撕碎了香港的文化名片？？？（許留山）](https://youtu.be/vkZJdSJIrsM) · 2026-12-02T09:00
 
-## lyon的离岸账户（2）
-- [美国国泰银行香港开户全攻略](https://youtu.be/U_9y3GnLJYo) · 2026-12-01T08:04
-- [华美银行开户前必看的10个问题](https://youtu.be/iWmrU9Wjyiw) · 2026-12-01T07:47
+## Car Club汽车试驾汇（2）
+- [探店新世代宝马BMW iX3：是时候考虑德系纯电SUV了！](https://youtu.be/ycWIo79cDg8) · 2026-12-02T09:08
+- [谁说吉利银河战舰700城市开不行？](https://youtu.be/vBXCYDrvENw) · 2026-12-02T09:08
 
-## 七七叭叭TALK（2）
-- [河南開封政府人員被圍堵，大喊大叫我們有紅頭文件！？富士康夜班真實記錄，看完的人都沈默了！！七七叭叭TALK第1047期20261201](https://youtu.be/N1QOdkHKotw) · 2026-12-01T07:25
-- [北京市內剛剛突發大火，幾分鐘燒光！？牆內經濟最被忽略的一點，原來是這些人決定了中國經濟的未來！！七七叭叭TALK『提神醒腦846』20261201](https://youtu.be/7FQ5YEb9p5M) · 2026-12-01T04:25
+## 太合音樂 Taihe Music-精選（2）
+- [厲娜【一萬次心動】HD 高清官方歌詞版 MV](https://youtu.be/NBsEqSHffKM) · 2026-12-02T09:00
+- [肖白_【愛你不少也不多】HD 高清官方歌詞版 MV](https://youtu.be/8iabd7tisxk) · 2026-12-02T08:00
 
-## 陳老師吃喝Now（1）
-- [【4K吃喝Now】 帶媽媽開車中國第十五站：雲南麗江！入住納西族三房庭院，逛大研古城，吃特色菌菇雞石頭火鍋！ --------非常感謝你們的關注和喜愛！](https://youtu.be/e8EnzxjZJJM) · 2026-12-01T16:01
+## 克雷兒 Claire（2）
+- [美國早午餐點餐公式！🥞 #Shorts](https://youtu.be/gDgLAi2BeWM) · 2026-12-02T08:18
+- [女生該怎麼投資自己？這 3 件事讓生活越來越好⚡️｜【英文看世界】 EP19](https://youtu.be/10crTN6tRWc) · 2026-12-02T07:11
 
-## 一生Lifetime（1）
-- [1976—1978：华国锋为何失去主动权，邓小平怎样推开改革的大门](https://youtu.be/SOwLpdl-HWw) · 2026-12-01T16:00
+## 大漂亮（2）
+- [【第二集】股神巴菲特离世，一个时代落幕，再见了！](https://youtu.be/w6-FSaIG_6Y) · 2026-12-02T07:34
+- [【第一集】股神巴菲特离世，一个时代落幕，再见了！](https://youtu.be/tqzCfWL1S3I) · 2026-12-02T07:31
 
-## TED（1）
-- [Kids React to a Poop Scientist | Actually Possible | TED](https://youtu.be/up3yGEnyI1Q) · 2026-12-01T16:00
+## 讲日本商业故事的欧桑（1）
+- [推人下地铁那位，会被判死刑么？｜日本判刑后，回国还会被判么？｜留学生那些神经病案例｜哪国人不重要？先得做个人｜不做不是为了怕，而是因为是人｜｜2026.12.2](https://youtu.be/R-ypqtCbl5g) · 2026-12-02T20:58
 
-## Ross Cameron - Warrior Trading（1）
-- [DAY 2 of My New Small Account Challenge ($2k Webull Account)](https://youtu.be/GpP1G4B5qhs) · 2026-12-01T15:24
+## Benjamin Cowen（1）
+- [Investing Through the Cycles | Inaugural Conference – Miami 2026](https://youtu.be/QJqi3K_V_Os) · 2026-12-02T19:22
 
-## TEKNIQ（1）
-- [Cold Starting World’s Largest Steam Tractor in the US](https://youtu.be/uFX9X-SgG8U) · 2026-12-01T14:59
-
-## Max Amini（1）
-- [BOOOBS 🤩 | Max Amini | Stand Up Comedy](https://youtu.be/g0sP-bcV-6g) · 2026-12-01T14:50
-
-## Xiaomanyc 小马在纽约（1）
-- [I Let 88-Year-Old Play His First Ever Video Game…GTA VI](https://youtu.be/E28JT-MxvI4) · 2026-12-01T14:45
-
-## 特鲁鲁（1）
-- [你真的還可以分辨出誰是AI？](https://youtu.be/eaydSHp8lQE) · 2026-12-01T14:42
-
-## 大话闲游（1）
-- [2027币圈大变局！国务院发布跨境赌博新规，USDT、U卡、交易所、港美股开户还能玩吗？普通人的出路在哪里？](https://youtu.be/MUdj5Kio_YU) · 2026-12-01T14:14
-
-## Cofit x 宋晏仁醫師 - 初日醫學（1）
-- [年紀越輕，血糖波動越穩定？Cofit Lab來解惑！#Cofit #CofitLab #血糖 #生活習慣 #健康](https://youtu.be/8ZpNW-5ACfY) · 2026-12-01T13:30
-
-## POC English（1）
-- [Stop Freezing When You Speak English (5-Day Challenge)](https://youtu.be/lcq2Uguujr8) · 2026-12-01T13:30
-
-## Celine's Way 不只是旅行（1）
-- [可以換鏡頭的運動相機？Insta360 Ace Pro 3 終於出啦！一台包辦潛水、運動、旅行、街拍、人像… 峇里島開箱實測！](https://youtu.be/J7LA8fanWiY) · 2026-12-01T13:29
-
-## 攝徒日記Fun TV（1）
-- [習近平崩潰隨時倒台！專訪中國64前輩，預言沈伯洋未來局勢，國民黨徹底舔共，北京急了，洋流台北敗選卻沒有散去](https://youtu.be/W-nZqfjVOro) · 2026-12-01T13:27
-
-## A Nomad Life自由旅居（1）
-- [大马电车市场又升级了！跟我一起试驾 Lotus 莲花最新电车 VS Tesla 六座 Model Y L，两款新车谁更值得买？](https://youtu.be/eSpgscBvj10) · 2026-12-01T13:25
-
-## barry看世界（1）
-- [GTA6这波，属实把13年的骂声变现了](https://youtu.be/Plqhv0xA_qU) · 2026-12-01T13:15
-
-## Amili Huang（1）
-- [The weather is so gloomy and rainy today that I really don't feel like heading out.](https://youtu.be/i1dwRUYNU_o) · 2026-12-01T13:11
-
-## 捧舅泰國（1）
-- [走進夜晚的芭堤雅六巷！最真實的街頭畫面，帶給我的感觸與啟發！Night Walk on Pattaya Soi 6🚶‍♂️‍➡️Unique Culture & Real Scenes 🇹🇭](https://youtu.be/-QWaBNaxzVY) · 2026-12-01T13:07
-
-## 邦妮區塊鏈 Bonnie Blockchain（1）
-- [台積電會被追上嗎？科技業界大佬分析半導體下一步怎麼走？#邦妮區塊鏈 #劉峻誠 #AlbertLiu #Kneron #NPU #2奈米 #28奈米 #摩爾定律](https://youtu.be/XpVKNACo44U) · 2026-12-01T13:05
-
-## Steve Kaufmann - lingosteve（1）
-- [Mastering Speaking: Your Ultimate Goal](https://youtu.be/VItRcoCBpIw) · 2026-12-01T13:04
-
-## The DoDo Men - 嘟嘟人（1）
-- [最愛開箱的頻道😆誰拿到新東西也一定要敲敲摸摸 才算有開箱完 #thedodomen #手撕日曆](https://youtu.be/QhWVaGVT6kw) · 2026-12-01T13:00
-
-## brain 學霸（1）
-- [別再跟讀整段英文！這位多語言高手只靠「1句話」磨出母語級發音](https://youtu.be/wXc3GA_VzIQ) · 2026-12-01T12:56
-
-## 悦耳音乐酱（1）
-- [求求你们别再毁歌了！经典歌曲被"糟蹋“的面目全非，原唱听了都得报警！](https://youtu.be/X5vSf-QFnAU) · 2026-12-01T12:34
-
-## Kevin在泰國（1）
-- [泰國出口狂飆，貿易逆差爆表！美國批評泰國轉運貿易，關稅大戰烽煙再起，網傳英偉達斷供！長期低利率不是好事，通貨膨脹掏空窮人錢包（泰國週刊 384 期 • 政經）](https://youtu.be/CQU65G8K_9w) · 2026-12-01T12:30
-
-## Space Videos（1）
-- [🌙 The Moon ·  24/7 — Lunar Atlas in Real NASA Imagery | Deep Sky Desk](https://youtu.be/lvJloEKnIOU) · 2026-12-01T12:29
-
-## Coin Bureau（1）
-- [The Trump Family's Crypto Empire Is COLLAPSING](https://youtu.be/kR2jJSWjPa0) · 2026-12-01T12:28
-
-## 腦哥 Chill塊鏈（1）
-- [從未看過巨鯨這麼做！他們看見了什麼？](https://youtu.be/HHPs2F7eAyE) · 2026-12-01T12:15
-
-## Relaxed Rachel 放鬆瑞秋（1）
-- [睡眠冥想 |  一聽就睡深度療癒正面感恩中文助眠](https://youtu.be/Kqni94CcWMI) · 2026-12-01T12:10
-
-## 零度解说（1）
-- [Muse.ai 绕过限制！最新免费注册，每周白送10亿Tokens，AI视频生成效果太炸裂了！｜零度解说](https://youtu.be/nPBJCDa0pms) · 2026-12-01T12:03
-
-## 龙光Justin（1）
-- [自动对焦！全系徕卡镜头！F1.77！Ace Pro 3](https://youtu.be/2QztaXuKLxs) · 2026-12-01T12:00
-
-## 一条Yit（1）
-- [他只有小學三年級文化，卻親手造出63個機器人 He Left School After Third Grade. Now He's Built 63 Robots by Hand.](https://youtu.be/3xE-db0nX_c) · 2026-12-01T12:00
-
-## Lester路肖南（1）
-- [当时代奖励“语言泡沫”，严肃做交易的人如何自处？｜500期](https://youtu.be/L6lKt-efWLg) · 2026-12-01T12:00
-
-## 楚儿恋爱说（1）
-- [為什麼你越有錢，女人越不珍惜！丨兩性丨情感丨戀愛](https://youtu.be/yuGbEKUT628) · 2026-12-01T12:00
-
-## 軍事情報局 · 周子定（1）
-- [F-15EX進駐沖繩！36架戰機瞄準台海，美國第一島鏈空戰體系升級。｜ #軍事情報局 #周子定](https://youtu.be/9eU21beHMiI) · 2026-12-01T12:00
-
-## 壹加壹（1）
-- [第一次參加日本三大火祭！當地副市長竟然來跟我們打招呼？！｜壹加壹](https://youtu.be/DRlG-5Uumzs) · 2026-12-01T12:00
-
-## 松明講心理（1）
-- [一個家出了敗家子，真的只是他的錯嗎？#人性 #家庭 #金錢 #人格 #創傷 #松明](https://youtu.be/njbT_W5zinI) · 2026-12-01T12:00
-
-## 外贸团长（1）
-- [irodori: A familiar shape, many visual personalities](https://youtu.be/A_qQgdSCGDA) · 2026-12-01T12:00
-
-## Kelly Tsai（1）
-- [壹加壹的令完全不會寫程式，卻靠AI花半年做出產品！上線兩天就一萬人註冊，到現在經營得如何？｜What's Next? EP22 ft. 壹加壹 令 @illyandlean ｜Kelly Tsai](https://youtu.be/ax7OCaTXO4c) · 2026-12-01T12:00
-
-## 陈曦Stanley（1）
-- [米蘭，你這時尚之都保真嗎？｜陈曦Stanley](https://youtu.be/YbBq18JPfVk) · 2026-12-01T12:00
-
-## VEXILLA潮時務所（1）
-- [土客战争始末：史书不敢提的广东内战｜持续14年，屠杀过百万，为什么教科书却讳莫如深？](https://youtu.be/cHj7RHwYj1I) · 2026-12-01T11:51
-
-## 總裁聊聊（1）
-- [如果我告訴你，你此刻的憤怒、心動，甚至昨天的一段記憶，都可以通過腦後一閃而過的激光憑空偽造？諾獎技術「光遺傳學」，正在向全人類證明一個恐怖事實：你的靈魂，只是一張隨時能被光改寫的圖紙。｜總裁聊聊](https://youtu.be/uFKm2w13HwM) · 2026-12-01T11:49
-
-## 視角晶晶（1）
-- [万古丹经王：魏伯阳参同契六千字讲透](https://youtu.be/ao7h7UhHODw) · 2026-12-01T11:35
-
-## FIRE 规划师（1）
-- [不是海南去不起，而是惠州更有性价比，广东最适合旅居生活的城市](https://youtu.be/DOE_E1Qlm1c) · 2026-12-01T11:30
-
-## Code Your English（1）
-- [Why People Lose Interest When You Give Too Much | B2 English Listening Practice Podcast](https://youtu.be/JspC7zncWYc) · 2026-12-01T11:30
-
-## Kokee講（1）
-- [芭提雅不只夜生活!! 路邊阿姨免費剪髮到底敢不敢剪?! | 芭提雅自由行EP 52](https://youtu.be/DCKvvKAZ8t8) · 2026-12-01T11:30
-
-## The Daily Aviation（1）
-- [US Marines Attempt a Crazy Cargo Plane Takeoff From an Aircraft Carrier in Middle of the Ocean](https://youtu.be/0uyiyk5TuVY) · 2026-12-01T11:29
-
-## 與人說（1）
-- [從泰國到台灣，最特殊的大陸移民🇹🇭🇹🇼 #泰北 #臺北 #泰緬孤軍 #泰北孤軍 #移民台灣 #大陸移民](https://youtu.be/ZqjDDlalF5U) · 2026-12-01T11:18
-
-## 超直白Chaozhibai（1）
-- [真的受夠我自己了⋯](https://youtu.be/r2Ds8au01XI) · 2026-12-01T11:06
-
-## 电丸科技AK（1）
-- [我在一台玩具机器人身上看到了 FSD 的影子｜Beni 运动控制技术鉴赏](https://youtu.be/s6f3g5Yk7h4) · 2026-12-01T11:02
-
-## Volka English（1）
-- [I Lost My Favorite Belt in Japan! 🇯🇵 + HUGE Unboxing Haul](https://youtu.be/xLiBdvd_Vzc) · 2026-12-01T11:00
-
-## 愛里 ALLIE（1）
-- [哪一個整型手術CP值最高？🤔💰](https://youtu.be/r0NMmdVbv5w) · 2026-12-01T11:00
-
-## 大狸子切切裡 Cherry OFFICIAL CHANNEL（1）
-- [《真正的縫合遊戲By bike：😮❓》｜大狸子切切裡](https://youtu.be/CyWsbS1frdA) · 2026-12-01T10:36
-
-## 腦洞大開（1）
-- [AI短劇搶飯碗，演員集體失業，中國14万臨演正在消失! 揭開「AI短劇」爆發後的影視寒冬！](https://youtu.be/n3n3rHVUzQs) · 2026-12-01T10:30
-
-## PanSci 泛科學（1）
-- [超新星影分身！鹿林天文台立功](https://youtu.be/vNlXTGWpboY) · 2026-12-01T10:00
-
-## 星斗大叔（1）
-- [十万块钱的镜头！？](https://youtu.be/gvswBxhE8YI) · 2026-12-01T10:00
-
-## 董DD在尼泊尔正版（1）
-- [落地温哥华第一顿饭就被翠花喂食！明明已有男友却毫不避嫌，这究竟是什么情况？【董DD在尼泊尔正版】](https://youtu.be/pNfUGyprQ34) · 2026-12-01T10:00
-
-## Kanho Yakushiji / 薬師寺寛邦 – Japanese Zen Music（1）
-- [Heart Sutra Music at Kongocho-ji | 四国遍路 第26番 金剛頂寺 | Kanho Yakushiji](https://youtu.be/LJMq63cnXd4) · 2026-12-01T10:00
-
-## 罗宾（1）
-- [住惠州，每周都能逛香港！从韩国回来，我竟觉得香港没那么贵了！](https://youtu.be/J6PiPhMrSOA) · 2026-12-01T10:00
-
-## 探索旅行號（1）
-- [看似要炸了卻沒人跑？30個工廠現場鏡頭，看懂哪幾秒才算真失控](https://youtu.be/7FyHL_-mV1k) · 2026-12-01T10:00
-
-## X調查（1）
-- [一場夏日祭典，一鍋咖喱如何釀成悲劇？回顧1998年那起案件的始末 ｜ 和歌山毒咖喱案](https://youtu.be/3zde_Csb0qU) · 2026-12-01T10:00
-
-## EarthInn（1）
-- [她從2031年帶回了「另一個自己」！#shorts #地球旅館](https://youtu.be/82LD9_nypxU) · 2026-12-01T09:56
-
-## 科幻桃小柏【官方频道】（1）
-- [2026最新電影《鯨口脫險》，斥資6000萬打造，深海恐懼全程窒息！](https://youtu.be/ezVY12tDHDs) · 2026-12-01T09:36
-
-## 程序员老张（1）
-- [告别传统AI换脸！AI实时换人来了，视频、直播、视频通话都能用！](https://youtu.be/xo1465wTjEA) · 2026-12-01T09:34
-
-## 大漂亮（1）
-- [美股开启23小时交易！美国这帮老登是盯上亚洲人的钱包了！为了割韭菜，连觉都不用睡了！现在好了白天也能亏钱了，终于不用熬夜亏钱了！](https://youtu.be/sPXhkjTqkR4) · 2026-12-01T09:31
-
-## 冒险雷探长（1）
-- [乌兰巴托的夜这首歌原本怎么唱，雷探长来尝试唱一下，蒙古语不好只是表达个民族风格。 #冒险雷探长 #乌兰巴托的夜](https://youtu.be/c1okgcR579E) · 2026-12-01T09:13
-
-## 未解之謎 扶搖（1）
-- [「珍珠蒙塵」的預言，真的還有後續？| #未解之謎 扶搖](https://youtu.be/9Oc7aiiv33E) · 2026-12-01T09:00
-
-## 太合音樂 Taihe Music-精選（1）
-- [Jaytrue【不焦慮】HD 高清官方歌詞版 MV](https://youtu.be/XLgmCayV85U) · 2026-12-01T09:00
-
-## 炫之幻（1）
-- [MossImage-终极版本(完全免费)-Spectrum 加速+二采细化/动漫转真实/可拖拽边界框版/Z-Image高清局部修复](https://youtu.be/3x99lL8efkw) · 2026-12-01T08:53
-
-## Tourister（1）
-- [BERGEN, NORWAY 🇳🇴 - EARLY MORNING Walking Tour](https://youtu.be/IDeGHoeYO9g) · 2026-12-01T08:43
-
-## 郑郑得证（1）
-- [【移植烏龍】換心臟換到一半血型搞錯了，女孩的血瘋狂攻擊新心臟。。。](https://youtu.be/uAe-5lm-cNM) · 2026-12-01T08:38
-
-## Kyung6Film（1）
-- [와, 진짜 되네? 홍콩 템포 티슈 챌린지](https://youtu.be/sG0mv3E7a30) · 2026-12-01T08:00
-
-## 베트남 다낭 이쁜이Danang Cutie（1）
-- [동남아 베트남 다낭에서 어쩔수없이 이렇게 살고 있습니다](https://youtu.be/PHPYIq-dUhI) · 2026-12-01T07:50
-
-## 老陌（1）
-- [这一年我经历了什么？大号被封、业务调整，从狂妄到内敛，我终于知道怕了！（2026.11.30） #产融结合 #虚拟工厂 #供应链金融 #贸易增量 #金融内幕 #实体经济](https://youtu.be/bZmc7Edajwc) · 2026-12-01T07:38
-
-## trader叫兽（1）
-- [BTC回踩这个支撑就能接？务必配合小级别情况！ #比特币#合约交易 #比特币 #合约交易](https://youtu.be/1IOqg5b4aEo) · 2026-12-01T07:23
-
-## 克雷兒 Claire（1）
-- [法國大叔的愛情忠告💗 年輕人必聽！👂 #Shorts](https://youtu.be/Zg9xr3YOyEM) · 2026-12-01T07:18
-
-## 是健社长啊（1）
-- [19岁日本女生遇害，20岁中国籍嫌疑人被捕，日本网络舆论正在发生什么？](https://youtu.be/lTY--H1gAV4) · 2026-12-01T06:49
-
-## 星洆的閒雲教練101（1）
-- [216. 療癒師的陷阱：為什麼越想幫一個人，有時越幫不上忙？ft. Mia 老師](https://youtu.be/4Nqsy_HL8DE) · 2026-12-01T06:25
-
-## 宇哥侃故事（1）
-- [这些吃货的搓饭速度也太快了吧！8【宇哥】](https://youtu.be/qQ_OiKhIjkM) · 2026-12-01T06:24
-
-## 老张亡命天涯（1）
-- [近期不要去越南胡志明，玩不了 #越南旅游 #越南攻略 #胡志明生活 #胡志明旅行 #老张亡命天涯](https://youtu.be/Sf60DQcIVoo) · 2026-12-01T06:00
-
-## 臺大演講網（1）
-- [Red Lines: Understanding the National Security Risks of Advanced AI｜ 第二屆前瞻 AI 安全論壇：AI 風險、治理與產業實踐](https://youtu.be/caF1KR-oi-I) · 2026-12-01T05:00
-
-## 硬核刘大（1）
-- [什么时候中国人值钱了，中国就强大了，这句话有错吗？ #中国 #中国经济 #时政 #社会热点 #经济 #财经 #财经资讯 #社会](https://youtu.be/_KGlaH6MpNk) · 2026-12-01T04:37
-
-## 狗狗币大师兄（1）
-- [除了OKX和币安，为什么还应该去开一个 Kraken？](https://youtu.be/pcM5AnyaXcg) · 2026-12-01T04:36
-
-## 林嘉凌 薔薔Maze（1）
-- [大家都說我妝濃 畫一個真正濃妝給你們看！？](https://youtu.be/XsAnN9zKk9I) · 2026-12-01T04:31
-
-## 美上美皮膚科-莊盈彥醫師（1）
-- [擦玻尿酸細紋變淡？玻尿酸的侷限 #玻尿酸 #細紋 #抗皺保養 #保濕 #A醇 #A醛 #莊盈彥醫師 #美上美皮膚科](https://youtu.be/pzC-gCwbVA4) · 2026-12-01T04:30
-
-## 老张是大佬（1）
-- [耳机和鼠标是如何走在一起的？为什么非要在一起？开个大眼儿](https://youtu.be/eonp8lnPTP8) · 2026-12-01T04:30
-
-## Leonard（1）
-- [「中國一選舉就亂?」三部被禁的選舉紀錄片, 揭示「中國式選舉」的真相。](https://youtu.be/cTggDQKJlZo) · 2026-12-01T04:22
-
-## 瑞恩情感TV（1）
-- [精神富裕的意義和定義 | 如何面對婚姻中忠誠的恐懼與焦慮 | 2026搭訕資源環境與難度 |  當今為什麼越來越不想談戀愛了慾望低迷 | 離婚率與短期關係 | 瑞恩直播453期](https://youtu.be/DPhwmt6B2ag) · 2026-12-01T04:07
-
-## 五岳散人（1）
-- [习近平会上网吗？他为什么会说“过不了互联网这一关，就过不了长期执政这一关”？](https://youtu.be/G0OIeNgh9ds) · 2026-12-01T03:41
-
-## Chaologies 超说（1）
-- [十年前开始学管钱，如今它彻底改变了我的生活｜真希望 20 歲就懂](https://youtu.be/paS5KiKsDJs) · 2026-12-01T03:41
-
-## DEAR HELEN (海轮海轮)（1）
-- [抓住每一个起心动念 放大它 Y5-1-202.2《已知的实相V》](https://youtu.be/FCc5cnP8EEs) · 2026-12-01T03:30
-
-## Last Days（1）
-- [Come pray with me](https://youtu.be/mSoGDrThUds) · 2026-12-01T03:19
-
-## 记者易速利（1）
-- [即将掌控国会的民主党人连发12封文件保全通知，特朗普的两个儿子以外，明确点名和库什纳，指控其通过外交角色获得数亿美元管理费和投资机会，形同变相贿赂。库什纳举重若轻，已经做好参众两院听证准备，奉陪到底。](https://youtu.be/QTsZbBqbQ_I) · 2026-12-01T03:00
-
-## 美商挖挖Wow（1）
-- [👀AI影響真大? 美國科技業裁員真的狠!?😱#美國生活#移民故事#美國裁員#科技業#美國移民](https://youtu.be/KHs5LXnyweM) · 2026-12-01T03:00
-
-## 天下文化（1）
-- [曾經賠光700萬，42歲提早退休！愛瑞克的安靜致富實戰法則](https://youtu.be/vGXfv6ybkF4) · 2026-12-01T02:40
-
-## 明心内在科学（1）
-- [怎么判断物品是否含有负能量？能量清理真实案例，表面金光闪闪却藏着暗黑能量！一位高敏感女士的能量清理经历 | 明心内在科学](https://youtu.be/nKGGSni1WLA) · 2026-12-01T02:18
+## 上海宁在上海（1）
+- [已经消失的中年人｜上海的中年人苦透｜生活的压力巨大｜很多人面临困境｜](https://youtu.be/qFcWp6t57xg) · 2026-12-02T19:01
 
 ## 陈一发儿（1）
-- [陈一发儿：~❤周一放映室~佳片有约~今天看点儿啥❤~ （20261130）](https://youtu.be/_7lqI6cZqhk) · 2026-12-01T02:15
+- [陈一发儿：~❤今天播完休息一段时间，大宝下次见+GTA6❤~ （20261202）](https://youtu.be/gsOW7UeUDZc) · 2026-12-02T18:09
+
+## Last Days（1）
+- [Come pray with me](https://youtu.be/nx7CdxqBLQg) · 2026-12-02T18:02
+
+## Miss Honey 🍯 （1）
+- [slow english podcast #48 (Learn English with Stories)](https://youtu.be/KYzvJOgu23U) · 2026-12-02T17:29
+
+## 课代表立正（1）
+- [OpenRouter 上，Google 反超了 Anthropic。换模型真有这么容易？](https://youtu.be/LTNpXVz3UVo) · 2026-12-02T16:57
+
+## 大家车言论【官方频道 欢迎订阅】（1）
+- [看完这40台车，我哭了【大家车言论】](https://youtu.be/gSqWt1yNxXU) · 2026-12-02T16:14
+
+## Relax Massage TV💈（1）
+- [Barbershop Massage ANGEL HANDS 💆‍♂️ Pure Relaxation & Sleep ASMR](https://youtu.be/gm6jZzFCzwc) · 2026-12-02T16:13
+
+## DoctorRamani（1）
+- [Why Do You Feel Worse After Leaving a Narcissist? (AND WHAT TO DO)](https://youtu.be/w2cR6sFe2EU) · 2026-12-02T16:00
+
+## Coin Bureau（1）
+- [AI Stocks Are Rising. Bitcoin Isn't?!](https://youtu.be/JCJJwl4_KzE) · 2026-12-02T16:00
+
+## Xiaomanyc 小马在纽约（1）
+- [I Took an Amish Man to the World’s Most Futuristic City](https://youtu.be/IipjR1sbmAE) · 2026-12-02T15:58
+
+## 老陌（1）
+- [曾经的创业团队到底经历了什么？原有股东全部打散，分公司解散！（2026.12.02）#老陌 #创业失败 #创业故事 #创业复盘 #商业认知 #中國經濟 #商業認知 #銀髮經濟 #供應鏈金融](https://youtu.be/NFvSBS9f_Wg) · 2026-12-02T15:46
+
+## Max Amini（1）
+- [Chinese Magic | Max Amini | Stand-up Comedy](https://youtu.be/vLpmIUgyoo4) · 2026-12-02T15:08
+
+## 雷堤娜 Tyna（1）
+- [台灣的一個月就這樣過了耶🫪](https://youtu.be/SE56ZoHdPio) · 2026-12-02T15:04
+
+## 小成故事多（1）
+- [20歲飛行員的絕望吶喊，到底發生了什麼？「佛州空難」](https://youtu.be/V7FmjtqR3WU) · 2026-12-02T15:03
+
+## 江峰时刻（1）
+- [孫春蘭家族被查，習近平清零舊帳被翻](https://youtu.be/-4mxZRFHaSE) · 2026-12-02T15:00
+
+## 洋拉图（1）
+- [Bybit卡可以换卡面！你最喜欢哪张呢？ #虚拟卡 #u卡 #加密货币](https://youtu.be/AKl40TWBeow) · 2026-12-02T14:50
+
+## Terry Chen 泰瑞（1）
+- [黃仁勳回來了，Nvidia 為什麼還是漲不回去？真正的問題不是他](https://youtu.be/0RTkc_HcX5c) · 2026-12-02T14:45
+
+## 小翠時政財經（1）
+- [🔴【每日要聞】送別股神巴菲特！老黃聽證會表現太差，英偉達警報未解！邁威爾加速收購，前瞻給到2038！｜小翠時政財經 20261202](https://youtu.be/qSUe-tiasRY) · 2026-12-02T14:20
+
+## 王竹子的SM教学频道（1）
+- [【王竹子】生姜口塞制作&体验教学🤫这可太辣了。。。](https://youtu.be/pawh-ETZ3lI) · 2026-12-02T14:20
+
+## 峰哥Fege（1）
+- [台北建東大戰JOEY！實況主女友被"偷拍"？爭議越演越烈！｜峰哥 中秋烤肉](https://youtu.be/OS8WCclnWd8) · 2026-12-02T14:18
+
+## 不明白播客（1）
+- [如果现在习近平坐在你面前，你想跟他说什么？](https://youtu.be/AlbrtjGn-6Y) · 2026-12-02T14:10
+
+## A Nomad Life自由旅居（1）
+- [年末抽奖🎁我宣布：马来西亚是全球最会过节的国家之一！没有冬天，圣诞氛围却一点不输欧美！](https://youtu.be/RFUfua1ZkxI) · 2026-12-02T14:01
+
+## Learn English With TV Series（1）
+- [Learn English with THE LION KING — Rafiki & Simba](https://youtu.be/WBDX7RJJkYc) · 2026-12-02T14:00
+
+## 五大奇觀 Top5（1）
+- [普萊最新預言公布2027年五個危險字母！P、I、N、H、K究竟指向哪些國家？火山、海嘯、極端風暴恐接連出現！#預言 #2027 #plai](https://youtu.be/mbsk_AEEuok) · 2026-12-02T13:50
+
+## Junchi Cheung（1）
+- [女生喝完酒，更容易高潮吗？ #分享](https://youtu.be/EcbvEOXrFrE) · 2026-12-02T13:30
+
+## 程威銘醫師Dr. DKK（1）
+- [程醫師街訪中～ 第一次性經驗!?](https://youtu.be/-CwBDZMDKrk) · 2026-12-02T13:30
+
+## 與人說（1）
+- [台灣大陸兩岸真實對比！拿人當人！看見了台灣，更看清了大陸！](https://youtu.be/JxAbmOJiRcU) · 2026-12-02T13:30
+
+## DEAR HELEN (海轮海轮)（1）
+- [33 生物性信心与自然之源《一个美国哲学家的死后日志：威廉·詹姆士的世界观》珍·罗伯兹著   第十三章之一 William James 威廉·詹姆斯](https://youtu.be/coVPpnz8h8s) · 2026-12-02T13:30
+
+## Stan的聊政事兒頻道（1）
+- [股神落幕！巴菲特是如何把50万变成1万亿的？普通人能学吗？](https://youtu.be/PQKESuAx3xI) · 2026-12-02T13:25
+
+## Amili Huang（1）
+- [My sister is such an amazing photographer!](https://youtu.be/-kclhP9ihGo) · 2026-12-02T13:11
+
+## Steve Kaufmann - lingosteve（1）
+- [Master Languages: Embrace Mistakes for Fluency Growth](https://youtu.be/PWBU3BXNSzA) · 2026-12-02T13:04
+
+## 夸克说（1）
+- [英伟达芯片走私案，竟牵出太子集团！电诈集团到底在替谁办事？夸克说|誇克说](https://youtu.be/XC64Id7wIM8) · 2026-12-02T13:00
+
+## The DoDo Men - 嘟嘟人（1）
+- [加州最不像美國的度假小島！彷彿置身地中海還遇見百年野牛群！](https://youtu.be/8ZACHL_0sUA) · 2026-12-02T13:00
+
+## AD Cafe（1）
+- [東京咖啡廳推薦｜這 6 間必喝！排隊名店、抹茶、咖啡調酒一次看｜日本五天跑了 16 間咖啡廳（下）](https://youtu.be/q9B6PHyCB-0) · 2026-12-02T13:00
+
+## 一小時聽英文 One Hour English（1）
+- [🎧保母級英文聽力訓練｜跑腿跑到一半計畫全變，新同事群組叮咚響不停｜跑腿英文｜臨時改約｜B1英文｜English Listening Practice（附中文翻譯）](https://youtu.be/-VTpbNLMrV0) · 2026-12-02T13:00
+
+## Eydis Meditation (亞蒂絲冥想)（1）
+- [冥想引導：身體溝通、跟身體對話｜亞蒂絲冥想引導（疾病冥想、身體冥想、身體的秘密、當身體說不的時候、疾病健康身心連結、自我療癒、催眠可治病？催眠可醫病？）](https://youtu.be/yfr2dMaw4Pg) · 2026-12-02T13:00
+
+## 創造TV / 彼得教練（1）
+- [好久沒有好好呼吸了嗎？30 秒，先好好抱抱自己 #心靈療癒 #Shorts](https://youtu.be/1hPDxLm3N1k) · 2026-12-02T12:43
+
+## lowang小鹿（1）
+- [「lowang小鹿」正在直播！](https://youtu.be/u08QNtjvwbI) · 2026-12-02T12:26
+
+## 诚阅 ChengYue（1）
+- [重磅！DeepSeek开源：华为昇腾源代码](https://youtu.be/cfNNsagECIE) · 2026-12-02T12:24
+
+## 捧舅泰國（1）
+- [在泰國百貨公司頂樓跑步欣賞夕陽 🌅 走逛 Central Si Racha 百貨 & 美味沙拉吧 Sizzler Special｜Life in Thailand Is So Relaxing! 😌](https://youtu.be/ZFrFUPvedmA) · 2026-12-02T12:20
+
+## Metics Media（1）
+- [Hostinger VPS - Full Tutorial & Setup Guide (For Beginners)](https://youtu.be/JWx_kObBTP4) · 2026-12-02T12:00
+
+## 脑洞乌托邦（1）
+- [昨天還在炫富，今天直接心臟病發，韓國股民是如何把自己玩死的？](https://youtu.be/VrMpVWN_0QY) · 2026-12-02T12:00
+
+## 外贸团长（1）
+- [Xiamen Junqi Bags: A clear display gives each style room](https://youtu.be/Gvelypt00KE) · 2026-12-02T12:00
+
+## 驚掉下巴（1）
+- [80萬粉絲網紅竟然把粉絲賣到緬北？2026年最炸裂案件！至今5人生死未卜…[驚掉下巴 | 小烏]](https://youtu.be/iT-Ps6qTqLk) · 2026-12-02T12:00
+
+## 小A学财经（1）
+- [万字解读《苹果传》：车库创业是假的、Mac也不是他发明的，乔布斯真正牛在哪？](https://youtu.be/H9SpIflxa1w) · 2026-12-02T12:00
+
+## 黑男邱比特（1）
+- [17歲的興趣 @savannah](https://youtu.be/g5f-s0PcXwU) · 2026-12-02T12:00
+
+## Initium Media 端傳媒（1）
+- [EP05｜中港台的人如何看同一場台灣選舉？開票夜對談｜李厚辰 × vawongsir × 謝達文](https://youtu.be/Kz24cBCtXWI) · 2026-12-02T12:00
+
+## 林宣 Xuan Lin（1）
+- [一個人去泰北隱藏版山城秘境🇹🇭 清邁搭車4小時、轉700個彎才到的嬉皮小鎮，生活7天6夜全記錄！【拜縣 Pai】｜林宣 Xuan Lin](https://youtu.be/kTdrdPbBMH8) · 2026-12-02T12:00
+
+## 卓苡瑄Jessie（1）
+- [跟台灣不一樣？英國情侶、夫妻的相處模式｜台灣女森在英國｜英國生活｜卓苡瑄 Jessie](https://youtu.be/MiZ48whcBEg) · 2026-12-02T12:00
+
+## 心河摆渡（1）
+- [只要還在沉迷“低級快樂”，再多的自律和自虐，也救不了你 #認知提升 #感情 #知識 #科普 #思維](https://youtu.be/Swa9tA5cIWc) · 2026-12-02T12:00
+
+## Du Wen 内蒙古杜文（1）
+- [换装女王换囚服！王莉霞无期徒刑，孙绍骋陪葬，内蒙古官场大洗牌](https://youtu.be/xi3xh24XLYE) · 2026-12-02T11:54
+
+## 是健社长啊（1）
+- [娘のアトピーがなかなか治らない…日本のパパ・ママに聞きたいこと.](https://youtu.be/VDb3REz2lq8) · 2026-12-02T11:44
+
+## 蛊惑帮（1）
+- [【蛊惑幫】天降横祸！丈夫花掉百万，棋子一夜崩塌！我们帮她把钱追了回来](https://youtu.be/DEzabOwXFQs) · 2026-12-02T11:37
+
+## Zoe 左一（1）
+- [吉隆坡使馆公寓开箱｜Skyline Embassy太大气了 100 多万马币四大天王景观两房 无敌公施](https://youtu.be/t4CF9VUWZk0) · 2026-12-02T11:32
+
+## 銀座單向街書店（1）
+- [富坂聪：中日外交的历史与现实，感情用事还是国家利益？｜主持人，现场翻译：王前｜中文](https://youtu.be/7uqR0DHt244) · 2026-12-02T11:30
+
+## 邦妮區塊鏈 Bonnie Blockchain（1）
+- [股神巴菲特辭世，孫宇晨親揭當年天價得標慈善晚宴內幕！](https://youtu.be/GcW5Ys0a1iU) · 2026-12-02T11:20
+
+## 小人物說中國（1）
+- [華為徹底瘋了！連兩輪車！醫院都沒放過啊！換電一出就是世界首款！順便把蔚來汽車底褲扒光！國內沒有速成車！真的招笑啊！](https://youtu.be/8o-4Z2pZKek) · 2026-12-02T11:15
+
+## Godspeed Sleep-Relaxing-Healing music（1）
+- [🔴睡眠用bgm・疲労回復 睡眠用超熟睡音楽 α波→θ波→δ波へと 寝る前に聴くと疲れが取れる音楽 自律神経 疲労回復 熟睡 癒し ストレス緩和 Deep Relaxing Sleep Music](https://youtu.be/ZKIao0cn_6Y) · 2026-12-02T11:14
+
+## Kanho Yakushiji / 薬師寺寛邦 – Japanese Zen Music（1）
+- [大祓詞 × 般若心経｜黒式尉の舞｜薬師寺寛邦 × 茂山忠三郎](https://youtu.be/VAgc61j0PEI) · 2026-12-02T11:00
+
+## 林老师的旅行（1）
+- [一到曼谷我们就被送到“候诊室”，工作人员也不搭理我们](https://youtu.be/x0gP8Zyl54Q) · 2026-12-02T11:00
+
+## 堆金積玉（1）
+- [人均 GDP 歐盟第二，愛爾蘭人為什麼還是買不起房？政府其實也沒錢](https://youtu.be/33no0Hkqt_g) · 2026-12-02T11:00
+
+## 啵比健康（1）
+- [体重轻了，本来挺开心，可拎东西更费劲，爬楼也没以前有劲了。明明瘦了，怎么反而更没劲？减重时，光看掉了几斤还不够。你减掉的是脂肪，还是肌肉也跟着掉了？](https://youtu.be/yfd3PdRimrQ) · 2026-12-02T11:00
+
+## Alan Chen（1）
+- [巴菲特亲口说：股价下跌，是好消息](https://youtu.be/bmM2a-pnDFU) · 2026-12-02T11:00
+
+## 漢克蔡 | Ai 集（1）
+- [Claude Apps 完整攻略！15 分鐘做出 5 個高效辦公室應用程式，效率暴增！](https://youtu.be/YoOvaHOg3g4) · 2026-12-02T11:00
+
+## hannah（1）
+- [ひとり気ままに過ごしたニューヨーク1週間vlog](https://youtu.be/s2FKD6zqbdo) · 2026-12-02T11:00
+
+## 未來男友Liann（1）
+- [荒宅鬼觀音神像Ep2｜紅衣厲鬼高掛,靈動聲響不斷！鬼觀音神像竟然發出腐臭味…《未來男友Liann》｜靈異探險｜廢墟｜鄉野尋奇｜靈異檔案｜](https://youtu.be/cKar4Yjinr8) · 2026-12-02T11:00
+
+## 曹操说（1）
+- [习近平会终身执政吗？为什么不立接班人](https://youtu.be/kCZOCqGADM8) · 2026-12-02T11:00
+
+## 尼可拉斯楊（1）
+- [藍皮膚外星人 看全集請點擊左下角  #尼可拉斯楊 #未解之謎 #外星人 #星門計畫](https://youtu.be/OBEkKkRUFdM) · 2026-12-02T10:59
+
+## 松明講心理（1）
+- [低質量社交，正在耗盡你的人生！#松明 #社交 #清醒 #邊界 #成長](https://youtu.be/JJ-q0yBm6ss) · 2026-12-02T10:49
+
+## 科技小露（1）
+- [为什么你的 AI 不好用？普通IP | 家宽IP 哪一个更适合跑 AI？3 个免费工具助你查 IP，解决WEBRTC泄露问题，【Karing 分流设置】ChatGPT 降智？](https://youtu.be/OPHfY--_eoU) · 2026-12-02T10:31
+
+## 所长林超（1）
+- [这个世界就是一个草台班子！](https://youtu.be/tgWH7RBwXZs) · 2026-12-02T10:30
+
+## 啾啾鞋（1）
+- [這次不回宮了！女帝篇開局直走新世界線，我就想看不一樣的結局！｜女王的遊戲：盛世天下 女帝篇 EP1｜啾啾鞋](https://youtu.be/ZOK-6QlHUsI) · 2026-12-02T10:30
+
+## 圆Tarot（1）
+- [圆快讯 整合能量 无时限](https://youtu.be/sCMZ1kYtIsg) · 2026-12-02T10:29
+
+## 超直白Chaozhibai（1）
+- [唉😮‍💨便秘的人要小心了（？）](https://youtu.be/O_Xaxx1-vec) · 2026-12-02T10:27
+
+## 科幻桃小柏【官方频道】（1）
+- [真實靈異事件改編！一家人搬進偏僻農場，不料竟是噩夢的開始！一口氣看完《女巫農場》](https://youtu.be/qQ9fAomyjCo) · 2026-12-02T10:27
+
+## ami.moment（1）
+- [用FUJIFILM X-T6 拍秋天🍁｜3大「限定」新功能，值得換機嗎？ 📷](https://youtu.be/3wb95g6FIIM) · 2026-12-02T10:17
+
+## Namewee（1）
+- [黃明志一次創下兩項紀錄！](https://youtu.be/1jSEezfyY-c) · 2026-12-02T10:17
+
+## 小椰子专栏（1）
+- [北京天壇公園令人窒息的一幕，暴露出多少家長對孩子最殘忍的傷害【小椰子專欄 】](https://youtu.be/_QTZ5u6yGR0) · 2026-12-02T10:00
+
+## 星斗大叔（1）
+- [尼康D810，我的白月光相机](https://youtu.be/5wipgiAu4nY) · 2026-12-02T10:00
+
+## 罗宾（1）
+- [苏东坡被贬到惠州，我却是自己“流放”来的！刚到市区，就发现这里不一样！](https://youtu.be/ryUoAS0vgq0) · 2026-12-02T10:00
+
+## 安安的平行世界（1）
+- [如果習近平2022年按時交班，今天的中國會怎樣？｜清零還會拖到12月一夜放開嗎？青年失業率還會停發嗎？胡春華接手，哪件事最先不一樣？](https://youtu.be/0G8COiooX5E) · 2026-12-02T10:00
+
+## EarthInn（1）
+- [神為什麽選了他演佛陀？ #shorts #地球旅館](https://youtu.be/jEPuDtg2cUg) · 2026-12-02T10:00
+
+## 大狸子切切裡 Cherry OFFICIAL CHANNEL（1）
+- [難道說？爆料稱RTX60繫顯卡的發布計劃有著落了！#英偉達 #顯卡 #筆記本電腦](https://youtu.be/DoR-4QkH8Dg) · 2026-12-02T09:49
+
+## Positive Energy Meditation Music（1）
+- [528Hz - Fall Into Deep Sleep - Release Negative & Heavy Energy, Anxiety Relief](https://youtu.be/I3iDUyxomWI) · 2026-12-02T09:36
+
+## 蒼藍鴿的醫學天地（1）
+- [健檢數值都正常？小心忽略潛藏的健康風險！](https://youtu.be/2khJBxPZiT0) · 2026-12-02T09:30
+
+## 健康管理師李曉（1）
+- [睡前“頂腎搖胯”3分鐘，入睡快不起夜，我坚持7天，像换了一个人！【健康管理師李晓】#補腎壯陽#失眠#夜尿多](https://youtu.be/_MaTXu1zMAA) · 2026-12-02T09:15
+
+## Nico投资有道（1）
+- [玩转美股ETF：46分钟从入门到进阶全攻略！投资新手+上班族必看的财富增长指南｜美股ETF推荐｜VOO｜QQQ｜标普500｜纳指100｜高股息｜杠杆ETF｜美股定投｜投资组合配置](https://youtu.be/ESe1D_slTzI) · 2026-12-02T09:11
+
+## AI学长小林（1）
+- [Anthropic 暂停训练新模型，是真怕了还是在演戏？](https://youtu.be/bvLx8U3d_y4) · 2026-12-02T09:00
+
+## Mediastorm影视飓风（1）
+- [超越苹果的MR头显，会是它吗？PICO Space Pro上手](https://youtu.be/fZbHTdq4LbE) · 2026-12-02T09:00
+
+## Cofit x 宋晏仁醫師 - 初日醫學（1）
+- [提離職後老闆加薪挽留，千萬別心軟！大人學創辦人：除非老闆給你「這個條件」，否則別留下｜【初日會客室】Bryan](https://youtu.be/brH4Ym32ags) · 2026-12-02T09:00
+
+## 西康札记Xikang（1）
+- [吃了一天垃圾食品只为致敬巴菲特 一个伟大的美国人|后悔没学巴菲特 买的美股大都被深套|为什么从未考虑移民日本？不是日本不好 是想离中国人远点|东京站台推人惨案](https://youtu.be/e8c15KCdlCo) · 2026-12-02T08:56
+
+## 孫佬（1）
+- [黃仁勳回歸救股市？別高興太早，AI早期泡沫的破滅才剛剛開始！｜孫佬 Mr. Sun Official](https://youtu.be/gGbz7yhOtEw) · 2026-12-02T08:48
+
+## 죠니 Johnny（1）
+- [가성비 박살 났다는 동남아, 추억여행은 재밌을까? [베트남1]](https://youtu.be/pBCmqJt2qK8) · 2026-12-02T08:40
+
+## 王志安 （1）
+- [說老毛是獨裁者，毛澤東自己先認了](https://youtu.be/bya-bfnGzFE) · 2026-12-02T08:16
+
+## 才子情感（1）
+- [男人背叛，為什麼痛苦的是原配？](https://youtu.be/idhoU53tLhw) · 2026-12-02T08:00
+
+## 林sasa在上海（1）
+- [餐厅美味避孕套大点评：椰子、香菜、酱香酒～～](https://youtu.be/-DGBwrOUT6U) · 2026-12-02T07:54
+
+## 七七叭叭TALK（1）
+- [山東底層人悲慘的一生！當這個社會經濟出問題的時候，幾乎所有人都會因此陷入危機！七七叭叭TALK第1048期20261202](https://youtu.be/MbxqDkv5TCo) · 2026-12-02T07:25
+
+## 解读君（1）
+- [巴菲特去世特别纪念：付鹏系统拆解巴菲特的投资系统理论，他为什么重仓日本五大商社 【文字稿件已经发布与解读君推特X】](https://youtu.be/byQqjK2mDGI) · 2026-12-02T07:02
+
+## 老张亡命天涯（1）
+- [在菲律宾天使城的一天情侣vlog #旅行vlog #旅行玩家 #菲律宾 #天使城](https://youtu.be/uz0YpP9T23Q) · 2026-12-02T07:00
+
+## 医痴的木头屋（1）
+- [我的美国路（十九）：实习生涯](https://youtu.be/lP6vxRvwOFs) · 2026-12-02T06:50
+
+## 兴凯湖莹莹（1）
+- [东北人冬天不洗澡？零下二十度洗个澡有多难？丫头洗澡一搓全是泥](https://youtu.be/pEqs40l48eg) · 2026-12-02T06:30
+
+## 小Lu说（1）
+- [Claude + Pollo AI + Whop：自动剪辑直播视频并赚取奖励，一个视频，两种变现渠道，零基础轻松上手](https://youtu.be/7n-gdda067I) · 2026-12-02T06:00
+
+## 五岳散人（1）
+- [生为中国人，我不知到该说点啥：东京那个事儿，让我第一次有了某种羞愧感](https://youtu.be/ePtEJdaVkXQ) · 2026-12-02T05:44
+
+## 老范讲故事（1）
+- [老范读评12月2日 AI编程让普通人能写代码，大项目维护还是门槛吗？ #AI编程](https://youtu.be/xGvJqzsEwnI) · 2026-12-02T05:22
+
+## 臺大演講網（1）
+- [資安院 AI 資安治理發展｜ 第二屆前瞻 AI 安全論壇：AI 風險、治理與產業實踐](https://youtu.be/x6ZR2trud2s) · 2026-12-02T05:00
+
+## Leah's Diary 莉雅老师（1）
+- [Getting breakfast in Beijing, China 🇨🇳  #china #food #chinatravel #vlog #chinesefood #english](https://youtu.be/SxcimCDequ4) · 2026-12-02T04:30
+
+## 美上美皮膚科-莊盈彥醫師（1）
+- [打了1726為什麼還要擦藥？#1726雷射 #控油雷射 #口服A酸 #痘痘 #毛孔粗大 #美上美皮膚科](https://youtu.be/CkgOJCSDPr8) · 2026-12-02T04:30
