@@ -1,73 +1,55 @@
-# 订阅雷达 2026-12-18（回看 24 小时）
-频道 67/944 抓取成功 · 新视频 43 条
+# 订阅雷达 2026-12-19（回看 24 小时）
+频道 66/944 抓取成功 · 新视频 23 条
 
-## 全民話燒（15）
-- [國民黨立院黨團要架空鄭麗文？莊瑞雄：為爭權在火拼｜#全民話燒](https://youtu.be/rUHKLMD53gY) · 2026-12-18T05:30
-- [美商務部長聽證會點名台灣　曝黃仁勳曾私訊抱怨晶片管制｜#全民話燒](https://youtu.be/iKTYGZXgxpY) · 2026-12-18T05:12
-- [美商務部長聽證會點名台灣　曝黃仁勳曾私訊抱怨晶片管制｜#全民話燒](https://youtu.be/3BR97UFjzQc) · 2026-12-18T05:11
-- [國民黨立院黨團要架空鄭麗文？莊瑞雄：為爭權在火拼｜#全民話燒](https://youtu.be/jRlP766Bo3Q) · 2026-12-18T05:00
-- [台南警殉職案二審逆轉　家屬向警政署長喊話了｜#全民話燒](https://youtu.be/DsIW02V_5CY) · 2026-12-18T04:30
-- [賴清德演講遇2軍官訕笑　沈伯洋：僅提醒紀律遵守｜#全民話燒](https://youtu.be/FA9WKvn6228) · 2026-12-18T04:00
-- [爆黃仁勳不滿「400議美元營收沒了」　美商務部長公開簡訊內容｜#全民話燒](https://youtu.be/RS5jXN1d8kg) · 2026-12-18T03:30
-- [賴瑞隆送上「Nice胖」　民進黨立委超嗨反應曝｜#全民話燒](https://youtu.be/SqSLmJuKZGM) · 2026-12-18T03:15
-- [沈伯洋選後帶妻女遊宜蘭　曝小麻糬最愛飲品｜#全民話燒](https://youtu.be/nO5INvcilz0) · 2026-12-18T03:04
-- [沈伯洋選後帶妻女遊宜蘭　曝小麻糬最愛飲品｜#全民話燒](https://youtu.be/MAMFvHhosCA) · 2026-12-18T03:03
-- [沈伯洋吃銅鑼燒引購買潮　排隊人潮畫面曝光｜#全民話燒](https://youtu.be/0pgV3VCLWOM) · 2026-12-18T03:00
-- [美商務部長赴國會作證拋震撼彈　稱黃樂「很快會被起訴」｜#全民話燒](https://youtu.be/NUptJz22Iic) · 2026-12-18T02:30
-- [基隆倉庫凌晨竄火舌　消防急派41人灌救｜#全民話燒](https://youtu.be/_T4F4QMiu8g) · 2026-12-18T01:17
-- [蔣萬安稱「兩岸對峙」中方不買單　梁文傑也批：對海空軍不公平｜#全民話燒](https://youtu.be/WP3fnjestXo) · 2026-12-18T01:16
-- [王志安告輸移民署要對峙劉世芳　YTR批：不是你能要求人家的｜#全民話燒](https://youtu.be/T4MfPmGLFgM) · 2026-12-18T01:15
+## 狗狗币大师兄（5）
+- [本金100萬買美股怎麼配最穩？每月新存的1萬塊，我竟全部拿去買這隻！ #資產配置 #美股ETF #短期美債](https://youtu.be/ng_quxK4pG0) · 2026-12-19T05:00
+- [亲测转错直接秒封！英国iFAST银行大陆远程开户怎么一遍过？不补工资条填报技巧，跨境转账防封红线一次讲透。](https://youtu.be/HGX3AylZ0RY) · 2026-12-19T02:55
+- [科技股跌成狗，這隻紅利ETF今年反漲29%！再配短期美債吃高息等抄底 #美股ETF #高股息 #短期美債](https://youtu.be/FplxNBXKxdk) · 2026-12-18T11:00
+- [手握3774億現金0管理費！納指跌20%它反漲12.8%，唯一隱憂是？ #伯克希爾 #巴菲特 #美股投資](https://youtu.be/vsyfEfZreLk) · 2026-12-18T09:00
+- [防守別只買電力消費！這隻冷門ETF20年多賺30萬，還白嫖AI紅利 #美股ETF #醫療股 #長期投資](https://youtu.be/DVnqHK7Tg14) · 2026-12-18T07:00
 
-## 王剑每日观察Kim's Observation（12）
-- [数据中心大规模倒闭 中国AI产业开始烂尾/美国会推翻川普对爱泼斯坦法案的否决/民主党参议员要卢特尼克辞职/人民币国际化加速的用意/王剑每日观察/20261217](https://youtu.be/OLvgebpTlkg) · 2026-12-18T05:05
-- [实体店倒闭了，电商为什么也活不下去了？/王剑每日观察 #shortsvideo #shortsviral #shortsfeed #shortvideo](https://youtu.be/o96LZkquHKo) · 2026-12-18T03:53
-- [中共疯狂追缴社保费，把中小企业往死里逼/王剑每日观察 #shortsvideo #shortsviral #shortsfeed #shortvideo](https://youtu.be/3vu3FKuErEg) · 2026-12-17T22:03
-- [外交电报揭露美国商务部不作为，英伟达芯片大规模走私中国/王剑每日观察 #shortsvideo #shortsviral #shortsfeed #shortvideo](https://youtu.be/SDCaD_MDKPQ) · 2026-12-17T21:55
-- [台湾陆委会直指，新华社捏造川普对台言论/王剑每日观察 #shortsvideo #shortsviral #shortsfeed  #shortvideo](https://youtu.be/jUh8x0MH9nQ) · 2026-12-17T21:20
-- [川普否决爱泼斯坦法案，众议院415票对5票反杀！/王剑每日观察 #shortsviral #shortsvideo #shortsfeed #shortvideo](https://youtu.be/7GPa6I3kqlc) · 2026-12-17T21:13
-- [川普否决爱泼斯坦法案 众议院反杀/外交电报揭示美国商务部不作为/新华社捏造川普对台言论/疯狂追缴社保费 中共逼死大批中小企业/王剑每日观察/20261217](https://youtu.be/PLdeoN9d5o0) · 2026-12-17T18:16
-- [习近平和川普一年见了四次，究竟勾兑成了啥？/王剑每日观察 #shortsvideo #shortsviral #shortsfeed #shortvideo](https://youtu.be/wwvUg42YkoE) · 2026-12-17T07:36
-- [哈尔滨病猪肉风暴殃及百亿红肠产业，调查报道遭下架/王剑每日观察 #shortsvideo #shortsviral #shortsfeed #shortvideo](https://youtu.be/VyNNlwYpQbo) · 2026-12-17T07:18
-- [美国婴儿潮一代老去，养老照护成为美国家庭的共同难题/王剑每日观察 #shortsvideo #shortsviral #shortsfeed #shortvideo](https://youtu.be/KtnQhNBGP2o) · 2026-12-17T07:00
-- [纽约警方加强地铁安保，再增派200名警员/王剑每日观察 #shortsvideo #shortsviral #shortsfeed](https://youtu.be/nSzkz7ydPBU) · 2026-12-17T06:53
-- [美国立法禁售中国汽车，赴美建厂也不行/王剑每日观察 #shortsvideo #shortsviral #shortsfeed](https://youtu.be/rFQVstnkWi4) · 2026-12-17T06:48
-
-## TEKNIQ（2）
-- [Extreme Ride on South America’s Handmade Gravity Transport Cart](https://youtu.be/AmaLDLghR5E) · 2026-12-18T06:00
-- [The Extreme Process of Producing Super-Expensive and Mysterious Black Salt](https://youtu.be/Xypbhg9uwBI) · 2026-12-17T12:37
+## Fashion Channel（4）
+- [Vintage in Pills PACO RABANNE Spring 2005 Paris - Fashion Channel](https://youtu.be/W-a6d1rl3QI) · 2026-12-19T03:00
+- [FERRAGAMO Eau De Parfum - Il Lusso incontra la Tradizione - Fashion Channel Chronicle](https://youtu.be/_utUOFHTKC0) · 2026-12-18T19:00
+- [THE SWAN Art Hearts Spring 2027 New York](https://youtu.be/4RWWwST2d-0) · 2026-12-18T14:00
+- [MOUNTAIN Trends FW 2026 - 4k](https://youtu.be/oxWjb7ClBb4) · 2026-12-18T09:00
 
 ## Benjamin Cowen（2）
-- [James Check: Rethinking Bear Markets - ITC Conference 2026](https://youtu.be/z2m14KL9KEk) · 2026-12-18T00:43
-- [Randi Hipper: Money For A New Generation - ITC Conference 2026](https://youtu.be/ztH9dYneQUc) · 2026-12-17T16:40
+- [Conviction vs. Flexibility: Investing Through Uncertainty - ITC Conference 2026](https://youtu.be/5-kLRt4sy80) · 2026-12-18T21:54
+- [Mark Yusko: The Three M’s of Macro: Money, Markets & Mayhem - ITC Conference 2026](https://youtu.be/zihquczEXAY) · 2026-12-18T12:10
 
-## TED（2）
-- ["As jobs disappear, so will identity" #TEDTalks](https://youtu.be/S8q97J0bN2U) · 2026-12-17T21:00
-- [Why Government Is Slow — and How to Fix It | Li Hongyi | TED](https://youtu.be/jnPW7v75wEY) · 2026-12-17T16:00
+## 野哥黑白行 WAY OF YE（1）
+- [為什麼那麼多人對墨西哥的印像這麼差？等我到了那裡, 才發現沒那麼簡單！](https://youtu.be/rY7PW5C_jn0) · 2026-12-19T03:33
 
-## The Daily Show（2）
-- [There is nothing heartwarming about kids showing up to c**k-block their parents](https://youtu.be/wexWoXa1Fjw) · 2026-12-17T20:02
-- [Dr. Oz’s PSA is what happens when you do a Jennifer Hudson spirit tunnel with only white people](https://youtu.be/tgKWXBvvx3M) · 2026-12-17T18:02
+## Ariannita la Gringa（1）
+- [Are you a Negative Nancy or a Positive Polly?](https://youtu.be/Uo_9GxOwQis) · 2026-12-18T22:04
 
-## The Daily Aviation（1）
-- [US Door Gunner Unleashes His M134 Minigun From Moving Helicopter](https://youtu.be/NX5J6hx2GYY) · 2026-12-18T06:00
+## 杜安調查團（1）
+- [2015年羅斯威爾幻燈片 後來被證實是什麼？｜羅斯威爾｜外星人幻燈片｜UFO｜外星人｜杜安調查團](https://youtu.be/A-F4yG85TxQ) · 2026-12-18T15:15
 
-## BIGDONGDONG（1）
-- [【LIVE】2026/12/17 来吧～玩玩GTA6了](https://youtu.be/XKjhxrRGGlI) · 2026-12-18T04:22
+## 瑞恩情感TV（1）
+- [瑞恩學Game體驗人生來時的路 | 為這個行業而生的人 | 成名前的成長和經歷 |  我是誰系列 | 瑞恩情感TV](https://youtu.be/e9ptUIZZrAI) · 2026-12-18T13:00
 
-## 老厉害（1）
-- [「Anthropic」20261215：2026年度经济指数报告，AI已经深刻影响不同行业群体的就业和薪资，基于Claude订阅用户数据的深度分析](https://youtu.be/nqG9_fGE-Yw) · 2026-12-17T22:00
+## 十萬個品牌故事 100k Brand Stories（1）
+- [【十萬品牌故事】從市值340億到淪為仙股，初代網紅奶茶為何被消費者拋棄？（奈雪的茶）](https://youtu.be/pcqPnVA4uSs) · 2026-12-18T12:45
 
-## 豬豬隊友 Scott & Wendy（1）
-- [P 人悲劇！爸爸大出包在日本租不了車 😭｜東京費爾蒙酒店 Fairmont Tokyo｜豬豬隊友 Scott & Wendy](https://youtu.be/BNaLECJKKH4) · 2026-12-17T13:14
+## TangTalk—您的美国数字居民专家（1）
+- [02｜AI 推荐来的访客，下单率是搜索访客的 2～3 倍？](https://youtu.be/yO9fq616Vkc) · 2026-12-18T12:00
 
-## 曹操说（1）
-- [中央经济工作会议解读：2027年，中国的钱先给谁？｜北京不缺钱，为什么不肯发给老百姓？｜习近平](https://youtu.be/qtg7RwOZdkk) · 2026-12-17T11:00
+## Godspeed Sleep-Relaxing-Healing music（1）
+- [🔴睡眠用bgm・疲労回復 睡眠用超熟睡音楽 α波→θ波→δ波へと 寝る前に聴くと疲れが取れる音楽 自律神経 疲労回復 熟睡 癒し ストレス緩和 Deep Relaxing Sleep Music](https://youtu.be/DaE70rUYfL4) · 2026-12-18T11:10
 
-## 先看评测（1）
-- [二手车大崩盘！油车、BBA、新能源谁最坑？买卖车避坑指南！车主报告 EP11](https://youtu.be/54cUu_e8RwM) · 2026-12-17T10:19
+## 韦小宝课堂（1）
+- [河内EP.12 河内唯一钢管舞俱乐部！韦少强推](https://youtu.be/Hv-ZOcxQEgw) · 2026-12-18T11:00
 
-## 星斗大叔（1）
-- [相机电池到底买原厂还是副厂](https://youtu.be/-Jq2Qkv1joY) · 2026-12-17T10:00
+## 大厨阿斗 Chef Adou（1）
+- [油脂直降50%！红烧肉里多加1颗苹果，果香解腻、入口即化｜4招硬核逼油+水炒糖色全流程 #红烧肉 #苹果红烧肉 #苹果烧肉 #家常菜 #苹果做菜 #果香红烧肉 #水炒糖色 #糖色 #下饭菜 #下酒菜](https://youtu.be/yOcA02rCNuI) · 2026-12-18T10:47
 
-## Easy English（1）
-- [English for Beginners](https://youtu.be/9lBVqzHzGvA) · 2026-12-17T10:00
+## 洋拉图（1）
+- [40%自动返佣来了！Kraken海妖注册攻略：美国合规交易所，安全出金必备](https://youtu.be/xiLIWDe-2LE) · 2026-12-18T09:56
+
+## 科幻桃小柏【官方频道】（1）
+- [2026奇幻大片《寒夜怪談》，耗資3800萬打造，三大惡靈審判守財奴！](https://youtu.be/GFtZ60ZMKgo) · 2026-12-18T09:24
+
+## 阿冉（1）
+- [黄俄女人娜然，凭什么嫁入香港顶级豪门——霍家？](https://youtu.be/6lQbzgJVzjQ) · 2026-12-18T09:14
